@@ -1,12 +1,11 @@
 # INDRA | GitHub map
 
-28 December 2026 IST  ·  80 files plus this index  ·  [Open INDRA](https://github.com/Aditya-Narayan-Singh-aero/INDRA)
+29 December 2026 IST  ·  101 files plus this index  ·  [Open INDRA](https://github.com/Aditya-Narayan-Singh-aero/INDRA)
 
 Search with Ctrl+F for a filename.
 
 ## Quick navigation
 
-- [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/README.md)
 - [01_Project_Overview](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/01_Project_Overview)
 - [02_Research_and_Design](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/02_Research_and_Design)
 - [03_Hardware_Development](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/03_Hardware_Development)
@@ -17,8 +16,13 @@ Search with Ctrl+F for a filename.
 - [08_Photos_and_Videos](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/08_Photos_and_Videos)
 - [09_Final_Assembly](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/09_Final_Assembly)
 
+## Root files
+
+- [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/README.md)
+
 ## [01_Project_Overview](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/01_Project_Overview)
 
+- [D04_Next_Steps.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/01_Project_Overview/D04_Next_Steps.md)
 - [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/01_Project_Overview/README.md)
 
 ## [02_Research_and_Design](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/02_Research_and_Design)
@@ -27,12 +31,13 @@ Search with Ctrl+F for a filename.
 
 ## [03_Hardware_Development](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/03_Hardware_Development)
 
-- [INDRA_RX_Wiring_4.100.pdf](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/03_Hardware_Development/INDRA_RX_Wiring_4.100.pdf)
 - [INDRA_RX_Wiring_4.93.pdf](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/03_Hardware_Development/INDRA_RX_Wiring_4.93.pdf)
-- [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/03_Hardware_Development/README.md)
-- [README_RX_Wiring_4.100.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/03_Hardware_Development/README_RX_Wiring_4.100.md)
+- [INDRA_RX_Wiring_4.100.pdf](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/03_Hardware_Development/INDRA_RX_Wiring_4.100.pdf)
 - [README_RX_Wiring_4.93.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/03_Hardware_Development/README_RX_Wiring_4.93.md)
+- [README_RX_Wiring_4.100.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/03_Hardware_Development/README_RX_Wiring_4.100.md)
+- [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/03_Hardware_Development/README.md)
 - [D03_Circuit_Diagrams](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/03_Hardware_Development/D03_Circuit_Diagrams)
+- [D04_Circuit_Diagrams](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/03_Hardware_Development/D04_Circuit_Diagrams)
 
 ## [03_Hardware_Development/D03_Circuit_Diagrams](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/03_Hardware_Development/D03_Circuit_Diagrams)
 
@@ -40,6 +45,11 @@ Search with Ctrl+F for a filename.
 - [D03_02_LCD_I2C.pdf](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/03_Hardware_Development/D03_Circuit_Diagrams/D03_02_LCD_I2C.pdf)
 - [D03_03_LDR_Divider.pdf](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/03_Hardware_Development/D03_Circuit_Diagrams/D03_03_LDR_Divider.pdf)
 - [D03_04_Optical_Loop.pdf](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/03_Hardware_Development/D03_Circuit_Diagrams/D03_04_Optical_Loop.pdf)
+
+## [03_Hardware_Development/D04_Circuit_Diagrams](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/03_Hardware_Development/D04_Circuit_Diagrams)
+
+- [D04_01_Transmitter.pdf](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/03_Hardware_Development/D04_Circuit_Diagrams/D04_01_Transmitter.pdf)
+- [D04_02_Receiver.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/03_Hardware_Development/D04_Circuit_Diagrams/D04_02_Receiver.md)
 
 ## [04_Software_Development](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development)
 
@@ -49,8 +59,9 @@ Search with Ctrl+F for a filename.
 ## [04_Software_Development/INDRA-AI-v1.0](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-AI-v1.0)
 
 - [.gitignore](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-AI-v1.0/.gitignore)
-- [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-AI-v1.0/README.md)
+- [config.example.json](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-AI-v1.0/config.example.json)
 - [main.py](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-AI-v1.0/main.py)
+- [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-AI-v1.0/README.md)
 - [requirements.txt](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-AI-v1.0/requirements.txt)
 - [test.py](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-AI-v1.0/test.py)
 - [firmware](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-AI-v1.0/firmware)
@@ -102,6 +113,11 @@ Search with Ctrl+F for a filename.
 ## [04_Software_Development/INDRA-DS-v1.0/dashboard](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/dashboard)
 
 - [app.py](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/dashboard/app.py)
+- [pages](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/dashboard/pages)
+
+## [04_Software_Development/INDRA-DS-v1.0/dashboard/pages](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/dashboard/pages)
+
+- [01_Optical_Receiver.py](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/dashboard/pages/01_Optical_Receiver.py)
 
 ## [04_Software_Development/INDRA-DS-v1.0/data_pipeline](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/data_pipeline)
 
@@ -119,13 +135,13 @@ Search with Ctrl+F for a filename.
 
 - [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/README.md)
 - [D03_Optical_Bench](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/D03_Optical_Bench)
+- [INDRA_D04_Arduino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino)
 - [indra_i2c_scanner](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_i2c_scanner)
 - [indra_rx_lcd_test](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_rx_lcd_test)
 - [indra_rx_ldr_test](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_rx_ldr_test)
 
 ## [04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/D03_Optical_Bench](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/D03_Optical_Bench)
 
-- [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/D03_Optical_Bench/README.md)
 - [indra_lcd_display.ino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/D03_Optical_Bench/indra_lcd_display.ino)
 - [indra_led_blink.ino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/D03_Optical_Bench/indra_led_blink.ino)
 - [indra_optical_binary_test.ino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/D03_Optical_Bench/indra_optical_binary_test.ino)
@@ -134,26 +150,71 @@ Search with Ctrl+F for a filename.
 - [indra_optical_multibyte_test.ino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/D03_Optical_Bench/indra_optical_multibyte_test.ino)
 - [indra_optical_response_test.ino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/D03_Optical_Bench/indra_optical_response_test.ino)
 - [indra_rx_ldr_test.ino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/D03_Optical_Bench/indra_rx_ldr_test.ino)
+- [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/D03_Optical_Bench/README.md)
+
+## [04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino)
+
+- [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/README.md)
+- [indra_rx_binary_test](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_rx_binary_test)
+- [indra_rx_byte_test](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_rx_byte_test)
+- [indra_rx_calibration](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_rx_calibration)
+- [indra_rx_crc8](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_rx_crc8)
+- [indra_tx_blink_test](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_tx_blink_test)
+- [indra_tx_byte_test](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_tx_byte_test)
+- [indra_tx_crc8](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_tx_crc8)
+- [indra_tx_multibyte](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_tx_multibyte)
+
+## [04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_rx_binary_test](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_rx_binary_test)
+
+- [indra_rx_binary_test.ino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_rx_binary_test/indra_rx_binary_test.ino)
+
+## [04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_rx_byte_test](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_rx_byte_test)
+
+- [indra_rx_byte_test.ino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_rx_byte_test/indra_rx_byte_test.ino)
+
+## [04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_rx_calibration](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_rx_calibration)
+
+- [indra_rx_calibration.ino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_rx_calibration/indra_rx_calibration.ino)
+
+## [04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_rx_crc8](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_rx_crc8)
+
+- [indra_rx_crc8.ino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_rx_crc8/indra_rx_crc8.ino)
+
+## [04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_tx_blink_test](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_tx_blink_test)
+
+- [indra_tx_blink_test.ino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_tx_blink_test/indra_tx_blink_test.ino)
+
+## [04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_tx_byte_test](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_tx_byte_test)
+
+- [indra_tx_byte_test.ino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_tx_byte_test/indra_tx_byte_test.ino)
+
+## [04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_tx_crc8](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_tx_crc8)
+
+- [indra_tx_crc8.ino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_tx_crc8/indra_tx_crc8.ino)
+
+## [04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_tx_multibyte](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_tx_multibyte)
+
+- [indra_tx_multibyte.ino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino/indra_tx_multibyte/indra_tx_multibyte.ino)
 
 ## [04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_i2c_scanner](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_i2c_scanner)
 
+- [indra_i2c_scanner.ino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_i2c_scanner/indra_i2c_scanner.ino)
 - [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_i2c_scanner/README.md)
 - [REQUIREMENTS.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_i2c_scanner/REQUIREMENTS.md)
-- [indra_i2c_scanner.ino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_i2c_scanner/indra_i2c_scanner.ino)
 
 ## [04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_rx_lcd_test](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_rx_lcd_test)
 
+- [indra_rx_lcd_test.ino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_rx_lcd_test/indra_rx_lcd_test.ino)
 - [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_rx_lcd_test/README.md)
 - [REQUIREMENTS.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_rx_lcd_test/REQUIREMENTS.md)
 - [TEST_RECORD.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_rx_lcd_test/TEST_RECORD.md)
-- [indra_rx_lcd_test.ino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_rx_lcd_test/indra_rx_lcd_test.ino)
 
 ## [04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_rx_ldr_test](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_rx_ldr_test)
 
+- [indra_rx_ldr_test.ino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_rx_ldr_test/indra_rx_ldr_test.ino)
 - [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_rx_ldr_test/README.md)
 - [REQUIREMENTS.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_rx_ldr_test/REQUIREMENTS.md)
 - [TEST_RECORD.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_rx_ldr_test/TEST_RECORD.md)
-- [indra_rx_ldr_test.ino](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_rx_ldr_test/indra_rx_ldr_test.ino)
 
 ## [04_Software_Development/INDRA-DS-v1.0/firmware/indra_avionics](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/indra_avionics)
 
@@ -167,15 +228,19 @@ Search with Ctrl+F for a filename.
 
 - [2026-12-25_RX_LCD_Test_Results.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/2026-12-25_RX_LCD_Test_Results.md)
 - [D03_Optical_Test_Log.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D03_Optical_Test_Log.csv)
+- [D04_Concurrent_Frames.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D04_Concurrent_Frames.csv)
+- [D04_Test_Log.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D04_Test_Log.csv)
 - [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/README.md)
 - [Test_Record_Template.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/Test_Record_Template.md)
 
 ## [07_Project_Reports](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/07_Project_Reports)
 
 - [D03_Updates_and_Files.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/D03_Updates_and_Files.md)
+- [D04_Updates_and_Files.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/D04_Updates_and_Files.md)
 - [INDRA_Verification_Report_2026-12-24.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-24.md)
 - [INDRA_Verification_Report_2026-12-25.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-25.md)
 - [INDRA_Verification_Report_2026-12-26.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-26.md)
+- [INDRA_Verification_Report_2026-12-29.pdf](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-29.pdf)
 - [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/README.md)
 
 ## [08_Photos_and_Videos](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/08_Photos_and_Videos)
@@ -183,6 +248,7 @@ Search with Ctrl+F for a filename.
 - [INDRA_Day2_Final.mp4](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/08_Photos_and_Videos/INDRA_Day2_Final.mp4)
 - [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/08_Photos_and_Videos/README.md)
 - [2026-12-26_D03_Evidence](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/08_Photos_and_Videos/2026-12-26_D03_Evidence)
+- [2026-12-29_D04_Evidence](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/08_Photos_and_Videos/2026-12-29_D04_Evidence)
 
 ## [08_Photos_and_Videos/2026-12-26_D03_Evidence](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/08_Photos_and_Videos/2026-12-26_D03_Evidence)
 
@@ -194,6 +260,12 @@ Search with Ctrl+F for a filename.
 - [D03_HW_05_Optical_Blockage.png](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/08_Photos_and_Videos/2026-12-26_D03_Evidence/D03_HW_05_Optical_Blockage.png)
 - [D03_HW_06_Multibyte_Verification.png](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/08_Photos_and_Videos/2026-12-26_D03_Evidence/D03_HW_06_Multibyte_Verification.png)
 - [D03_HW_07_Optimized_Optical_Test.png](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/08_Photos_and_Videos/2026-12-26_D03_Evidence/D03_HW_07_Optimized_Optical_Test.png)
+
+## [08_Photos_and_Videos/2026-12-29_D04_Evidence](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/08_Photos_and_Videos/2026-12-29_D04_Evidence)
+
+- [D04_HW_01_Signal_Loss_Recovery.mp4](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/08_Photos_and_Videos/2026-12-29_D04_Evidence/D04_HW_01_Signal_Loss_Recovery.mp4)
+- [INDRA_AI_Tracker_Silent_Blurred.mp4](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/08_Photos_and_Videos/2026-12-29_D04_Evidence/INDRA_AI_Tracker_Silent_Blurred.mp4)
+- [INDRA_D04_Combined_Blurred.png](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/08_Photos_and_Videos/2026-12-29_D04_Evidence/INDRA_D04_Combined_Blurred.png)
 
 ## [09_Final_Assembly](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/09_Final_Assembly)
 
