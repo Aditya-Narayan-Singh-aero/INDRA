@@ -10,11 +10,11 @@ This confirms brightness response. Optical message decoding and the two-laptop d
 
 - 2026-12-25_RX_LDR_Response_Test.mp4 (omitted)
 - 2026-12-25_RX_Serial_Monitor.png (omitted)
-- [INDRA_Verification_Report_2026-12-25.pdf](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-25.pdf)
+- [INDRA_Verification_Report_2026-12-25.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-25.md)
 
 ## Day 3 • 26–27 December 2026 IST
 
-[Optical test CSV](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D03_Optical_Test_Log.csv) • [Report](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-26.pdf) • [Evidence](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/08_Photos_and_Videos/2026-12-26_D03_Evidence)
+[Optical test CSV](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D03_Optical_Test_Log.csv) • [Report](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-26.md) • [Evidence](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/08_Photos_and_Videos/2026-12-26_D03_Evidence)
 
 - Manual reset during upload cleared the sync error. Restoring the missing 5 V jumper restored LCD power.
 - Five initial pairs averaged 198 off and 262 on. Clear path 170 → 170. Blocked path 170 → 0. The operator confirmed three matches after clearing.
