@@ -1,5 +1,11 @@
 # INDRA-AI v1.0 — software package
 
+## Day 4 • 28–29 December 2026 IST
+
+Run `python main.py --config config.example.json --dry-run`. This profile uses 95° centers, inverted axes, gains 0.13 and 0.105, an 18 px deadband and 0.60 confidence. The sample port is unassigned. Do not run test.py on the optical receiver port. The camera still misidentified a chair. Keep actuators and laser disconnected.
+
+[Report](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-29.pdf) · [Next tests](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/01_Project_Overview/D04_Next_Steps.md)
+
 INDRA is a vision-guided pan/tilt prototype. The laptop runs Python (camera, YOLO object detection, Kalman smoothing, angle calculation and serial output). An Arduino runs the `.ino` firmware and drives the two servos.
 
 ## Important status
@@ -46,14 +52,14 @@ Ultralytics may download the small `yolov8n.pt` model on first run. Internet acc
 Keep `send_hardware_commands` set to `false` in `config.json`.
 
 ```bash
-python main.py --dry-run
+python main.py --config config.example.json --dry-run
 ```
 
 Press `q` or Escape to quit. The default target class is `person`. Change `target_class` in `config.json` to a COCO class such as `car`, `bicycle`, `cat`, or `dog`. Use an empty string to accept all detected classes.
 
 ## 4. Upload Arduino firmware
 
-1. Open `firmware/arduino_uno_mega/indra_servo_controller.ino` in Arduino IDE.
+1. Open `firmware/arduino_uno_mega/indra_servo_controller/indra_servo_controller.ino` in Arduino IDE.
 2. Select the correct UNO or Mega board and COM port.
 3. Verify and upload.
 4. Open Serial Monitor at 115200 baud to check for `INDRA_READY`.
@@ -101,19 +107,6 @@ Run unit tests:
 ```bash
 python -m unittest discover -s tests -v
 ```
-
-## 8. GitHub
-
-```bash
-git init
-git add .
-git commit -m "Initial INDRA AI tracking software"
-git branch -M main
-git remote add origin https://github.com/YOUR-USERNAME/INDRA-AI.git
-git push -u origin main
-```
-
-Create the empty repository on GitHub first and replace `YOUR-USERNAME` with your account name. Do not commit private credentials or large model weights.
 
 ## Known limitations / next engineering work
 
