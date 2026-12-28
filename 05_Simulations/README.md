@@ -1,5 +1,11 @@
 # Simulations
 
+## Day 4 • 28–29 December 2026 IST
+
+The main page plots simulated signals. For live received bytes open the separate Optical Receiver page.
+
+[Optical Receiver](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/dashboard/pages/01_Optical_Receiver.py) · [Test summary](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D04_Test_Log.csv)
+
 Wokwi project exports, settings and screenshots. Label simulated outputs clearly.
 
 ## Day 3 • 26–27 December 2026 IST
