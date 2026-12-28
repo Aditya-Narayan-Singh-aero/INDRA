@@ -1,4 +1,13 @@
 # I.N.D.R.A. - Integrated Network for Denied-Environment Relay Avionics
+
+## Day 4 • 28–29 December 2026 IST
+
+Run `python -m streamlit run dashboard/app.py`. Select **Optical Receiver** in the sidebar, close Serial Monitor and click **Connect COM8**. Allow 25 seconds for synchronization. Disconnect and download the CSV before closing. The original main page still plots synthetic data. The legacy hardware description below is separate from this bench setup.
+
+[Eight sketches](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino) · [Optical Receiver](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/dashboard/pages/01_Optical_Receiver.py) · [Report](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-29.pdf)
+
+## Earlier design notes
+
 **Defense-Grade Swarm Communications Architecture via Directional Optical Telemetry (Li-Fi)**
 
 ---
