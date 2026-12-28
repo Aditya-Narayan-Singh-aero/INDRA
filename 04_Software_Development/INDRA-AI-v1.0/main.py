@@ -9,7 +9,7 @@ from indra.config import Config
 from indra.kalman import CenterKalman
 from indra.servo_math import target_to_angles
 from indra.vision import Detector
-import time
+
 
 def main():
     parser = argparse.ArgumentParser(description="INDRA vision-guided pan/tilt tracker")
@@ -44,7 +44,7 @@ def main():
         from indra.serial_link import ArduinoLink
         link = ArduinoLink(cfg.serial_port, cfg.baud_rate)
 
-    kalman = CenterKalman()
+    kalman = CenterKalman(frame_size=(cfg.frame_width, cfg.frame_height))
     last_command_time = 0.0
     last_angles = (cfg.pan_center, cfg.tilt_center)
     log_path = Path("logs")
@@ -66,7 +66,7 @@ def main():
 
             if detections:
                 # Select the largest detected target for a stable first version.
-                target = max(detections, key=lambda d: (d["box"][2]-d["box"][0]) * (d["box"][3]-d["box"][1]))
+                target = max(detections, key=lambda d: (d["box"][2] - d["box"][0]) * (d["box"][3] - d["box"][1]))
                 x, y = target["center"]
                 smooth_x, smooth_y = kalman.update(x, y)
                 pan, tilt = target_to_angles(
@@ -74,33 +74,34 @@ def main():
                     cfg.pan_center, cfg.tilt_center,
                     cfg.pan_gain, cfg.tilt_gain,
                     cfg.pan_min, cfg.pan_max, cfg.tilt_min, cfg.tilt_max,
-                    cfg.pan_inverted, cfg.tilt_inverted
+                    cfg.pan_inverted, cfg.tilt_inverted,
+                    deadband_pixels=cfg.deadband_pixels
                 )
                 now = time.monotonic()
-                moved_enough = abs(pan-last_angles[0]) + abs(tilt-last_angles[1]) >= 2
-                if moved_enough and (now-last_command_time)*1000 >= cfg.command_interval_ms:
+                moved_enough = abs(pan - last_angles[0]) + abs(tilt - last_angles[1]) >= 2
+                if moved_enough and (now - last_command_time) * 1000 >= cfg.command_interval_ms:
                     if link:
                         link.send_angles(int(pan), int(tilt))
                     last_angles = (pan, tilt)
                     last_command_time = now
                 x1, y1, x2, y2 = target["box"]
-                cv2.rectangle(frame, (x1,y1), (x2,y2), (0,255,0), 2)
-                cv2.circle(frame, (smooth_x,smooth_y), 5, (0,0,255), -1)
+                cv2.rectangle(frame, (x1, y1), (x2, y2), (0, 255, 0), 2)
+                cv2.circle(frame, (smooth_x, smooth_y), 5, (0, 0, 255), -1)
                 cv2.putText(frame, f'{target["label"]} {target["confidence"]:.2f}',
-                            (x1, max(20,y1-8)), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0,255,0), 2)
+                            (x1, max(20, y1 - 8)), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 255, 0), 2)
                 logger.writerow([time.time(), smooth_x, smooth_y, pan, tilt, target["confidence"]])
             else:
-                cv2.putText(frame, "Target not detected", (20,35),
-                            cv2.FONT_HERSHEY_SIMPLEX, 0.8, (0,165,255), 2)
+                cv2.putText(frame, "Target not detected", (20, 35),
+                            cv2.FONT_HERSHEY_SIMPLEX, 0.8, (0, 165, 255), 2)
 
             cv2.putText(frame, f"INDRA | PAN {last_angles[0]} | TILT {last_angles[1]}",
-                        (15,h-18), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255,255,255), 2)
+                        (15, h - 18), cv2.FONT_HERSHEY_SIMPLEX, 0.6, (255, 255, 255), 2)
             if not args.no_display:
                 cv2.imshow("INDRA - AI Pan/Tilt Tracker", frame)
                 key = cv2.waitKey(1) & 0xFF
                 if key in (ord("q"), 27):
                     break
-            
+
     finally:
         cap.release()
         cv2.destroyAllWindows()
@@ -108,6 +109,7 @@ def main():
         if link:
             link.close()
         print(f"Tracking log saved in {log_path.resolve()}")
+
 
 if __name__ == "__main__":
     main()
