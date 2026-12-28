@@ -1,5 +1,11 @@
 # I.N.D.R.A. | Receiver diagnostics
 
+## Day 4 • 28–29 December 2026 IST
+
+Use indra_tx_crc8 on Uno A and indra_rx_crc8 on Uno B. The CRC receiver is the saved file. Seven earlier listings were recovered from the session.
+
+[Eight sketches](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino) · [Transmitter](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/03_Hardware_Development/D04_Circuit_Diagrams/D04_01_Transmitter.pdf) · [Receiver](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/03_Hardware_Development/D04_Circuit_Diagrams/D04_02_Receiver.md)
+
 These are independent test sketches for Arduino B. Uploading a sketch replaces the one currently on that board. Keep the servo controller and laser disconnected during receiver checks.
 
 - [I2C scanner](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/indra_i2c_scanner) identifies the display address. Use 115200 baud.
