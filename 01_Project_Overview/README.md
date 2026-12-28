@@ -6,4 +6,4 @@ Project brief, team roles and milestones. Distinguish demonstrated capabilities 
 
 The team sent six byte patterns through an LED and light sensor on one Uno. All 240 bits matched in the final five sweeps. Independent timing and frame checks are next.
 
-[Engineering report](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-26.pdf) • [Day 3 files](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/D03_Updates_and_Files.md)
+[Engineering report](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-26.md) • [Day 3 files](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/D03_Updates_and_Files.md)
