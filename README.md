@@ -6,13 +6,25 @@ Can a light sensor recover a byte sent by a blinking LED? INDRA explores that qu
 
 [Repository map](00_START_HERE_Drive_Architecture.md) · [Circuit diagram](03_Hardware_Development/D03_Circuit_Diagrams/D03_04_Optical_Loop.pdf) · [Test log](06_Testing_and_Verification/D03_Optical_Test_Log.csv) · [Five-run sketch](04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/D03_Optical_Bench/indra_optical_five_runs.ino)
 
+## Day 4 · Two-board optical test
+
+Two independent Unos exchanged 18 frames in order. All passed CRC checks while the tracker ran with servo output disabled. The camera still identified a chair as a person at 0.60 confidence.
+
+[Report](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-29.pdf) · [Team update](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/D04_Updates_and_Files.md) · [Test summary](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D04_Test_Log.csv) · [18-frame retest](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D04_Concurrent_Frames.csv)
+
+[Transmitter](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/03_Hardware_Development/D04_Circuit_Diagrams/D04_01_Transmitter.pdf) · [Receiver](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/03_Hardware_Development/D04_Circuit_Diagrams/D04_02_Receiver.md) · [Eight sketches](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino) · [Optical Receiver](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/dashboard/pages/01_Optical_Receiver.py)
+
+[Optical recovery](https://www.youtube.com/watch?v=17WiAS-QTxw) · [Camera dry run](https://www.youtube.com/watch?v=daj5HGH1M9w)
+
+Open **Optical Receiver** for live COM8 messages. The main page uses simulated data.
+
 ## Day 2 sensor test
 
 [Watch on YouTube](https://www.youtube.com/watch?v=avT_se_TzIg) · [Download the 1080p MP4](08_Photos_and_Videos/INDRA_Day2_Final.mp4)
 
 See how the receiver responds to room light, a phone flashlight and a covered sensor. The video pairs the original footage with an LCD close-up. The readings panel summarizes the test separately from the footage.
 
-## What worked on the bench
+## Day 3 · Single-board baseline
 
 The Arduino Uno switched a red LED on and off to send each bit. A light-dependent resistor (LDR) converted the light into an analog reading. The Uno averaged 20 samples per bit, compared the result with a threshold and displayed the reconstructed byte on a 16×2 I²C LCD.
 
@@ -25,11 +37,11 @@ The Arduino Uno switched a red LED on and off to send each bit. A light-dependen
 
 ![Serial monitor showing the final five-run totals](08_Photos_and_Videos/2026-12-26_D03_Evidence/D03_HW_07_Optimized_Optical_Test.png)
 
-One Uno timed both transmission and sampling. The final result covers six byte patterns repeated five times under those conditions. Independent transmitter and receiver clocks remain untested.
+One Uno timed both transmission and sampling. The final result covers six byte patterns repeated five times under those conditions. Day 4 tested two independent clocks.
 
 ## Software and simulation
 
-- [Vision and tracking](04_Software_Development/INDRA-AI-v1.0) contains Python experiments with OpenCV, YOLO and Kalman filtering. The archived calibration differs from the later bench configuration.
+- [Vision and tracking](04_Software_Development/INDRA-AI-v1.0) contains Python experiments with OpenCV, YOLO and Kalman filtering. Use config.example.json for the Day 4 dry run.
 - [Signal processing and dashboard](04_Software_Development/INDRA-DS-v1.0) models a noisy optical channel, filters the signal and decodes Hamming (7,4) codewords. The Streamlit and Plotly dashboard visualizes simulated data. Its fixed reliability labels are prototype text.
 
 ### Run the software demo
@@ -56,9 +68,9 @@ Select **Simulation** in the dashboard. In the terminal, check the recovered bit
 | [05 Simulations](05_Simulations) | Simulation records |
 | [06 Testing and Verification](06_Testing_and_Verification) | Measurements and test procedures |
 | [07 Project Reports](07_Project_Reports) | Daily engineering summaries |
-| [08 Photos and Videos](08_Photos_and_Videos) | Day 2 video and approved test screenshots |
+| [08 Photos and Videos](08_Photos_and_Videos) | Videos and reviewed screenshots |
 | [09 Final Assembly](09_Final_Assembly) | Assembly planning |
 
 ## Next experiments
 
-Separate the transmitter and receiver onto two boards, repeat the tests under different lighting conditions and measure how often corrupted frames go undetected.
+Test receiver-marker tracking and vary the light level. [Next tests](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/01_Project_Overview/D04_Next_Steps.md)
