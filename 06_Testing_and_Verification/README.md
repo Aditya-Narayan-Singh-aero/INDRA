@@ -1,5 +1,11 @@
 # Testing and Verification
 
+## Day 4 • 28–29 December 2026 IST
+
+The first combined screenshot showed an unexplained 34 s gap. The repeat recorded 18 valid frames at 11–12 s intervals. The intentional CRC rejection was a separate test.
+
+[Test summary](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D04_Test_Log.csv) · [18-frame retest](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D04_Concurrent_Frames.csv) · [Report](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-29.pdf)
+
 Keep test conditions, expected and observed results, failures, fixes and repeat tests together.
 
 ## 25 December 2026 — Physical light response passed
@@ -8,7 +14,7 @@ Arduino B started on COM8 at 115200 baud. The initial room-light sample ranged f
 
 This confirms brightness response. Optical message decoding and the two-laptop demonstration remain untested. The receiver was dismantled and packed after testing. Repeat the baseline check after reassembly.
 
-- 2026-12-25_RX_LDR_Response_Test.mp4 (omitted)
+- INDRA_Day2_Final.mp4 (omitted)
 - 2026-12-25_RX_Serial_Monitor.png (omitted)
 - [INDRA_Verification_Report_2026-12-25.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-25.md)
 
