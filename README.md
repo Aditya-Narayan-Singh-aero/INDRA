@@ -6,6 +6,12 @@ Can a light sensor recover a byte sent by a blinking LED? INDRA explores that qu
 
 [Repository map](00_START_HERE_Drive_Architecture.md) · [Circuit diagram](03_Hardware_Development/D03_Circuit_Diagrams/D03_04_Optical_Loop.pdf) · [Test log](06_Testing_and_Verification/D03_Optical_Test_Log.csv) · [Five-run sketch](04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/D03_Optical_Bench/indra_optical_five_runs.ino)
 
+## Day 2 sensor test
+
+[Watch on YouTube](https://www.youtube.com/watch?v=avT_se_TzIg) · [Download the 1080p MP4](08_Photos_and_Videos/INDRA_Day2_Final.mp4)
+
+See how the receiver responds to room light, a phone flashlight and a covered sensor. The video pairs the original footage with an LCD close-up. The readings panel summarizes the test separately from the footage.
+
 ## What worked on the bench
 
 The Arduino Uno switched a red LED on and off to send each bit. A light-dependent resistor (LDR) converted the light into an analog reading. The Uno averaged 20 samples per bit, compared the result with a threshold and displayed the reconstructed byte on a 16×2 I²C LCD.
@@ -50,7 +56,7 @@ Select **Simulation** in the dashboard. In the terminal, check the recovered bit
 | [05 Simulations](05_Simulations) | Simulation records |
 | [06 Testing and Verification](06_Testing_and_Verification) | Measurements and test procedures |
 | [07 Project Reports](07_Project_Reports) | Daily engineering summaries |
-| [08 Photos and Videos](08_Photos_and_Videos) | Approved simulation and bench screenshots |
+| [08 Photos and Videos](08_Photos_and_Videos) | Day 2 video and approved test screenshots |
 | [09 Final Assembly](09_Final_Assembly) | Assembly planning |
 
 ## Next experiments
