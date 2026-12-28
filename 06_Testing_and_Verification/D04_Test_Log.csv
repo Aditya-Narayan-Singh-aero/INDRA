@@ -1,0 +1,14 @@
+Date IST,Stage,Measurement,Result,Interpretation
+2026-12-29,Receiver calibration,175 off and 550 on,363 threshold,Recheck after realignment
+2026-12-29,Independent clocks,5 of 5 known bytes matched,Pass,Byte 170
+2026-12-29,Unprotected payload,12 of 12 in sequence,Pass,Two six-byte cycles without blockage
+2026-12-29,Unprotected interruption,128 and 84 observed instead of 255 and 170,Errors,Subsequent 12 values in sequence
+2026-12-29,CRC repeat,34 matching payload and CRC pairs,33 complete OK markers,One copied status ended in O
+2026-12-29,Dashboard loss,37 seconds from alert to next valid byte,Recovered,Includes time blocked
+2026-12-29,Dashboard rejection,128 rejected then 170 accepted,Pass,18 accepts and 1 reject across fault session
+2026-12-29,First concurrent run,34 second interval in screenshot,Unresolved,Full receiver log unavailable for this run
+2026-12-29,Combined retest,18 of 18 sequence matches,Pass,17 intervals of 11 to 12 seconds
+2026-12-29,AI tests,3 default tests and 8 configured points,Pass,No powered servo test
+2026-12-29,AI restart,3 successful launches,Pass,Camera dry runs only
+2026-12-29,AI concurrent,3877 detections with 87.09 percent mean confidence,Open,Operator confirmed chair false positive at 0.60 threshold
+2026-12-29,Receiver tracking,Marker beside LDR,Planned,No marker or live motion validation
