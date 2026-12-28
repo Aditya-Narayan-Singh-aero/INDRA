@@ -12,4 +12,4 @@ This confirms brightness response. Optical message decoding and the two-laptop d
 
 - 2026-12-25_RX_LDR_Response_Test.mp4 (omitted)
 - 2026-12-25_RX_Serial_Monitor.png (omitted)
-- [INDRA_Verification_Report_2026-12-25.pdf](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-25.pdf)
+- [INDRA_Verification_Report_2026-12-25.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-25.md)
