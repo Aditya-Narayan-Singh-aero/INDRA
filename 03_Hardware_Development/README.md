@@ -1,5 +1,11 @@
 # Hardware Development
 
+## Day 4 • 28–29 December 2026 IST
+
+Uno A on the large board drives the LED on D7. Uno B on the small board reads A0 and sends CRC events. Recheck threshold 363 after alignment.
+
+[Transmitter](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/03_Hardware_Development/D04_Circuit_Diagrams/D04_01_Transmitter.pdf) · [Receiver](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/03_Hardware_Development/D04_Circuit_Diagrams/D04_02_Receiver.md) · [Eight sketches](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/INDRA_D04_Arduino)
+
 Board assignments, labelled wiring diagrams, parts inventory and assembly notes.
 
 ## Receiver B
