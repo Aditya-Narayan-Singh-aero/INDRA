@@ -9,7 +9,7 @@
 
 ## Report and results
 
-- [INDRA_Verification_Report_2026-12-26.pdf](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-26.pdf)
+- [INDRA_Verification_Report_2026-12-26.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-26.md)
 - [D03_Optical_Test_Log.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D03_Optical_Test_Log.csv)
 - D03_Updates_and_Files.md (this file)
 
@@ -59,4 +59,4 @@ D01 and D02 labels identify the original checks. The team recreated those captur
 
 - [Drive map](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/00_START_HERE_Drive_Architecture.md) and portfolio guide (omitted)
 - Overview, hardware, diagnostics, simulations, test, report and media READMEs
-- [Media log](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/08_Photos_and_Videos/Media_Log.csv)
+- Internal media log
