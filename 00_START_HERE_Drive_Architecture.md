@@ -1,11 +1,12 @@
 # INDRA | GitHub map
 
-28 December 2026 IST  ·  78 files plus this index  ·  [Open INDRA](https://github.com/Aditya-Narayan-Singh-aero/INDRA)
+28 December 2026 IST  ·  80 files plus this index  ·  [Open INDRA](https://github.com/Aditya-Narayan-Singh-aero/INDRA)
 
 Search with Ctrl+F for a filename.
 
 ## Quick navigation
 
+- [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/README.md)
 - [01_Project_Overview](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/01_Project_Overview)
 - [02_Research_and_Design](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/02_Research_and_Design)
 - [03_Hardware_Development](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/03_Hardware_Development)
@@ -179,6 +180,7 @@ Search with Ctrl+F for a filename.
 
 ## [08_Photos_and_Videos](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/08_Photos_and_Videos)
 
+- [INDRA_Day2_Final.mp4](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/08_Photos_and_Videos/INDRA_Day2_Final.mp4)
 - [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/08_Photos_and_Videos/README.md)
 - [2026-12-26_D03_Evidence](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/08_Photos_and_Videos/2026-12-26_D03_Evidence)
 
