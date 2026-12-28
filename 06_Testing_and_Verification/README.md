@@ -1,0 +1,23 @@
+# Testing and Verification
+
+Keep test conditions, expected and observed results, failures, fixes and repeat tests together.
+
+## 25 December 2026 — Physical light response passed
+
+Arduino B started on COM8 at 115200 baud. The initial room-light sample ranged from 933 to 945. The startup screenshot shows 928 to 944. A phone flashlight about 5 cm away lowered the reading to roughly 410. Covering the sensor raised it to 1023.
+
+This confirms brightness response. Optical message decoding and the two-laptop demonstration remain untested. The receiver was dismantled and packed after testing. Repeat the baseline check after reassembly.
+
+- 2026-12-25_RX_LDR_Response_Test.mp4 (omitted)
+- 2026-12-25_RX_Serial_Monitor.png (omitted)
+- [INDRA_Verification_Report_2026-12-25.pdf](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-25.pdf)
+
+## Day 3 • 26–27 December 2026 IST
+
+[Optical test CSV](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D03_Optical_Test_Log.csv) • [Report](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-26.pdf) • [Evidence](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/08_Photos_and_Videos/2026-12-26_D03_Evidence)
+
+- Manual reset during upload cleared the sync error. Restoring the missing 5 V jumper restored LCD power.
+- Five initial pairs averaged 198 off and 262 on. Clear path 170 → 170. Blocked path 170 → 0. The operator confirmed three matches after clearing.
+- At 230, separate logs show 85 → 5 and a 43/48 summary. The original sequence is incomplete. Three full debug sweeps then passed at 230.
+- Final threshold 223 came from (202 + 244) / 2. Six patterns × five sweeps gave 30/30 bytes and 240/240 bits. Both ends used one clock.
+- Next test independent timing, missing frames and rejection of damaged bytes.
