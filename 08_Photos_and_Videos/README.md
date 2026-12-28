@@ -4,14 +4,12 @@ Store original photos and footage here. Use dated filenames and record the test 
 
 ## 25 December 2026 — Receiver B
 
-- 2026-12-25_RX_Wiring_Precheck_4.100.webp (omitted)
-- 2026-12-25_RX_LDR_Response_Test.mp4 (omitted)
-- 2026-12-25_RX_Serial_Monitor.png (omitted)
+[Watch the Arduino LDR test on YouTube](https://www.youtube.com/watch?v=avT_se_TzIg) · [INDRA_Day2_Final.mp4](INDRA_Day2_Final.mp4)
 
-All three captures are listed in the internal media log. Public clearance is pending.
+The 1080p video shows the original receiver footage, an LCD close-up and a summary of the recorded readings. The summary is not synchronized to the footage. The repository copy uses a smaller encode of the same 500 frames.
 
 ## Day 3 • 26–27 December 2026 IST
 
 [Evidence folder](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/08_Photos_and_Videos/2026-12-26_D03_Evidence) • Internal media log • [File list](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/D03_Updates_and_Files.md)
 
-14 shared captures cover the recreated checks and physical bench work. The camera dry-run original is restricted to the owner. The media log records all 15 items. D01 and D02 refer to the earlier test sequence. Public clearance is pending.
+Eight screenshots document the simulation checks and the optical bench tests. D01 and D02 refer to the earlier test sequence.
