@@ -1,5 +1,11 @@
 # Project Overview
 
+## Day 4 • 28–29 December 2026 IST
+
+Two independent Unos exchanged 18 frames in order. All passed CRC checks while the tracker ran with servo output disabled. The camera still identified a chair as a person at 0.60 confidence.
+
+[Team update](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/D04_Updates_and_Files.md) · [Report](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-29.pdf) · [Next tests](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/01_Project_Overview/D04_Next_Steps.md)
+
 Project brief, team roles and milestones. Distinguish demonstrated capabilities from planned features.
 
 ## Day 3 • 26–27 December 2026 IST
