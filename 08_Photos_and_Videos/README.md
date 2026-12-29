@@ -1,5 +1,11 @@
 # Photos and Videos
 
+## Day 5 • 29–30 December 2026 IST
+
+Three equipment photos show the AP850, the PAN outline and the underside brace.
+
+[Bench photos](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/08_Photos_and_Videos/2026-12-29_D05_Evidence) · [Day 5 report](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-30.pdf)
+
 ## Day 4 • 28–29 December 2026 IST
 
 The camera clip is silent with the face blurred. The combined screenshot retains the original dashboard values.
