@@ -1,5 +1,11 @@
 # Hardware Development
 
+## Day 5 • 29–30 December 2026 IST
+
+The PAN servo fits the 15 × 15 cm base. Screws did not grip the cardboard, so the tabs are taped and the underside is braced. Check clearance and stability before any powered trial. TILT remains loose.
+
+[Bench photos](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/08_Photos_and_Videos/2026-12-29_D05_Evidence) · [Day 5 report](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-30.pdf) · [Teardown and reassembly](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/09_Final_Assembly/D05_Teardown_and_Reassembly.md)
+
 ## Day 4 • 28–29 December 2026 IST
 
 Uno A on the large board drives the LED on D7. Uno B on the small board reads A0 and sends CRC events. Recheck threshold 363 after alignment.
