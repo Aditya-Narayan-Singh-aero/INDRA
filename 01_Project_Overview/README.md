@@ -1,5 +1,11 @@
 # Project Overview
 
+## Day 5 • 29–30 December 2026 IST
+
+Test the receiver marker separately from the optical link. Verify supply and mounting before allowing movement.
+
+[Verification plan](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/01_Project_Overview/D05_Verification_Plan.md) · [Team update](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/D05_Updates_and_Files.md) · [Teardown and reassembly](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/09_Final_Assembly/D05_Teardown_and_Reassembly.md)
+
 ## Day 4 • 28–29 December 2026 IST
 
 Two independent Unos exchanged 18 frames in order. All passed CRC checks while the tracker ran with servo output disabled. The camera still identified a chair as a person at 0.60 confidence.
