@@ -1,6 +1,6 @@
 # INDRA | GitHub map
 
-29 December 2026 IST  ·  101 files plus this index  ·  [Open INDRA](https://github.com/Aditya-Narayan-Singh-aero/INDRA)
+30 December 2026 IST  ·  109 files plus this index  ·  [Open INDRA](https://github.com/Aditya-Narayan-Singh-aero/INDRA)
 
 Search with Ctrl+F for a filename.
 
@@ -22,6 +22,7 @@ Search with Ctrl+F for a filename.
 
 ## [01_Project_Overview](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/01_Project_Overview)
 
+- [D05_Verification_Plan.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/01_Project_Overview/D05_Verification_Plan.md)
 - [D04_Next_Steps.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/01_Project_Overview/D04_Next_Steps.md)
 - [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/01_Project_Overview/README.md)
 
@@ -226,6 +227,7 @@ Search with Ctrl+F for a filename.
 
 ## [06_Testing_and_Verification](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/06_Testing_and_Verification)
 
+- [D05_Test_Log.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D05_Test_Log.csv)
 - [2026-12-25_RX_LCD_Test_Results.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/2026-12-25_RX_LCD_Test_Results.md)
 - [D03_Optical_Test_Log.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D03_Optical_Test_Log.csv)
 - [D04_Concurrent_Frames.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D04_Concurrent_Frames.csv)
@@ -235,6 +237,8 @@ Search with Ctrl+F for a filename.
 
 ## [07_Project_Reports](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/07_Project_Reports)
 
+- [D05_Updates_and_Files.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/D05_Updates_and_Files.md)
+- [INDRA_Verification_Report_2026-12-30.pdf](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-30.pdf)
 - [D03_Updates_and_Files.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/D03_Updates_and_Files.md)
 - [D04_Updates_and_Files.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/D04_Updates_and_Files.md)
 - [INDRA_Verification_Report_2026-12-24.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-24.md)
@@ -245,6 +249,7 @@ Search with Ctrl+F for a filename.
 
 ## [08_Photos_and_Videos](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/08_Photos_and_Videos)
 
+- [2026-12-29_D05_Evidence](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/08_Photos_and_Videos/2026-12-29_D05_Evidence)
 - [INDRA_Day2_Final.mp4](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/08_Photos_and_Videos/INDRA_Day2_Final.mp4)
 - [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/08_Photos_and_Videos/README.md)
 - [2026-12-26_D03_Evidence](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/08_Photos_and_Videos/2026-12-26_D03_Evidence)
@@ -267,6 +272,12 @@ Search with Ctrl+F for a filename.
 - [INDRA_AI_Tracker_Silent_Blurred.mp4](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/08_Photos_and_Videos/2026-12-29_D04_Evidence/INDRA_AI_Tracker_Silent_Blurred.mp4)
 - [INDRA_D04_Combined_Blurred.png](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/08_Photos_and_Videos/2026-12-29_D04_Evidence/INDRA_D04_Combined_Blurred.png)
 
+## [08_Photos_and_Videos/2026-12-29_D05_Evidence](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/08_Photos_and_Videos/2026-12-29_D05_Evidence)
+
+- [D05_HW_01_AP850.webp](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/08_Photos_and_Videos/2026-12-29_D05_Evidence/D05_HW_01_AP850.webp)
+- [D05_HW_04_Base_Outline.webp](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/08_Photos_and_Videos/2026-12-29_D05_Evidence/D05_HW_04_Base_Outline.webp)
+- [D05_HW_06_PAN_Underside.webp](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/08_Photos_and_Videos/2026-12-29_D05_Evidence/D05_HW_06_PAN_Underside.webp)
 ## [09_Final_Assembly](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/09_Final_Assembly)
 
+- [D05_Teardown_and_Reassembly.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/09_Final_Assembly/D05_Teardown_and_Reassembly.md)
 - [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/09_Final_Assembly/README.md)
