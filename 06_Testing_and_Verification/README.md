@@ -1,5 +1,11 @@
 # Testing and Verification
 
+## Day 5 • 29–30 December 2026 IST
+
+Both AA holders read 3.11 V. The combined pack read 6.24 V without load. Servo supply behavior under load, movement and marker tracking remain untested.
+
+[Test log](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D05_Test_Log.csv) · [Day 5 report](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-30.pdf) · [Verification plan](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/01_Project_Overview/D05_Verification_Plan.md)
+
 ## Day 4 • 28–29 December 2026 IST
 
 The first combined screenshot showed an unexplained 34 s gap. The repeat recorded 18 valid frames at 11–12 s intervals. The intentional CRC rejection was a separate test.
