@@ -6,6 +6,12 @@ Can a light sensor recover a byte sent by a blinking LED? INDRA explores that qu
 
 [Repository map](00_START_HERE_Drive_Architecture.md) · [Circuit diagram](03_Hardware_Development/D03_Circuit_Diagrams/D03_04_Optical_Loop.pdf) · [Test log](06_Testing_and_Verification/D03_Optical_Test_Log.csv) · [Five-run sketch](04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/D03_Optical_Bench/indra_optical_five_runs.ino)
 
+## Day 5 · Battery checks and temporary PAN mount
+
+The AP850 readings were 3.11 V per holder and 6.24 V combined without load. The PAN servo fits the temporary base. Both servos stayed unpowered. The stationary LED and LDR link remains the baseline demonstration.
+
+[Day 5 report](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-30.pdf) · [Test log](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D05_Test_Log.csv) · [Bench photos](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/08_Photos_and_Videos/2026-12-29_D05_Evidence) · [Verification plan](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/01_Project_Overview/D05_Verification_Plan.md) · [Teardown and reassembly](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/09_Final_Assembly/D05_Teardown_and_Reassembly.md)
+
 ## Day 4 · Two-board optical test
 
 Two independent Unos exchanged 18 frames in order. All passed CRC checks while the tracker ran with servo output disabled. The camera still identified a chair as a person at 0.60 confidence.
@@ -73,4 +79,4 @@ Select **Simulation** in the dashboard. In the terminal, check the recovered bit
 
 ## Next experiments
 
-Test receiver-marker tracking and vary the light level. [Next tests](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/01_Project_Overview/D04_Next_Steps.md)
+Test receiver-marker tracking and vary the light level. [Next tests](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/01_Project_Overview/D05_Verification_Plan.md)
