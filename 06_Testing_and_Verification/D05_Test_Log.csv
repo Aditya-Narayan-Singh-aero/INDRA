@@ -1,0 +1,13 @@
+Date IST,Stage,Measurement,Result,Interpretation
+2026-12-29,AP850 continuity,Beep on probe contact,Observed,Functional check only
+2026-12-29,AA cell 1,1.55 V,Recorded,Open circuit
+2026-12-29,AA cell 2,1.56 V,Recorded,Open circuit
+2026-12-29,AA cell 3,1.55 V,Recorded,Open circuit
+2026-12-29,AA cell 4,1.56 V,Recorded,Open circuit
+2026-12-29,Holder A,3.11 V,Recorded,Two cells without load
+2026-12-29,Holder B,3.11 V,Recorded,Two cells without load
+2026-12-29,Combined holders,6.24 V,Recorded,Separate reading from the 6.22 V arithmetic sum. No load
+2026-12-29,Servo identification,Two SG90 labels marked 9 g,Observed,Label check only
+2026-12-29,PAN mounting,Screws did not grip corrugated board,Temporary fit,Tabs taped and underside braced. Lead routed below
+2026-12-29,External supply and motion,No load test or servo command,Not tested,Power and mount verification pending
+2026-12-29,TILT and marker,No installation or marker run,Pending,Keep hardware output disabled
