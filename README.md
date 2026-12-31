@@ -6,6 +6,12 @@ Can a light sensor recover a byte sent by a blinking LED? INDRA explores that qu
 
 [Repository map](00_START_HERE_Drive_Architecture.md) · [Circuit diagram](03_Hardware_Development/D03_Circuit_Diagrams/D03_04_Optical_Loop.pdf) · [Test log](06_Testing_and_Verification/D03_Optical_Test_Log.csv) · [Five-run sketch](04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/D03_Optical_Bench/indra_optical_five_runs.ino)
 
+## Day 6 • Marker tracking and Uno simulation
+
+The final moving test detected 211 of 239 frames. The other 28 positions were estimates. Wokwi acknowledged three commands. The AVR emulator accepted 118 recorded commands while the LED stream continued. Physical movement remains unverified.
+
+[Software backup](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/05_Simulations/INDRA_D06_Software.zip) · [Test log](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D06_Test_Log.csv) · [Report](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2027-01-01.pdf) · [Team update](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/D06_Updates_and_Files.md)
+
 ## Day 5 · Battery checks and temporary PAN mount
 
 The AP850 readings were 3.11 V per holder and 6.24 V combined without load. The PAN servo fits the temporary base. Both servos stayed unpowered. The stationary LED and LDR link remains the baseline demonstration.
