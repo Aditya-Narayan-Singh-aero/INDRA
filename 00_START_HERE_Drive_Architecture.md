@@ -1,6 +1,6 @@
 # INDRA | GitHub map
 
-30 December 2026 IST  ·  109 files plus this index  ·  [Open INDRA](https://github.com/Aditya-Narayan-Singh-aero/INDRA)
+1 January 2027 IST  ·  113 files plus this index  ·  [Open INDRA](https://github.com/Aditya-Narayan-Singh-aero/INDRA)
 
 Search with Ctrl+F for a filename.
 
@@ -223,10 +223,12 @@ Search with Ctrl+F for a filename.
 
 ## [05_Simulations](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/05_Simulations)
 
+- [INDRA_D06_Software.zip](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/05_Simulations/INDRA_D06_Software.zip)
 - [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/05_Simulations/README.md)
 
 ## [06_Testing_and_Verification](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/06_Testing_and_Verification)
 
+- [D06_Test_Log.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D06_Test_Log.csv)
 - [D05_Test_Log.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D05_Test_Log.csv)
 - [2026-12-25_RX_LCD_Test_Results.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/2026-12-25_RX_LCD_Test_Results.md)
 - [D03_Optical_Test_Log.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D03_Optical_Test_Log.csv)
@@ -237,6 +239,8 @@ Search with Ctrl+F for a filename.
 
 ## [07_Project_Reports](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/07_Project_Reports)
 
+- [D06_Updates_and_Files.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/D06_Updates_and_Files.md)
+- [INDRA_Verification_Report_2027-01-01.pdf](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2027-01-01.pdf)
 - [D05_Updates_and_Files.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/D05_Updates_and_Files.md)
 - [INDRA_Verification_Report_2026-12-30.pdf](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_Verification_Report_2026-12-30.pdf)
 - [D03_Updates_and_Files.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/D03_Updates_and_Files.md)
