@@ -1,0 +1,14 @@
+Test,Measured,Total,Unit,Scope
+First live movement,104,240,frames,Includes repeated images
+Final live movement original detector,181,239,frames,Same moving segment as combined
+Final live movement combined detector,211,239,frames,88.3 percent measured
+Final live movement fresh detections,105,119,frames,Exact repeats excluded
+Final live movement predictions,28,239,frames,Unverified positions
+Final live empty phase,0,90,false locks,Three seconds
+Final live return windows,2,3,windows with detection,First return window missed
+Controlled brighter movement,222,240,frames,Earlier separate diagnostic
+Synthetic tag cases,200,200,checks,50 IDs at four orientations
+AVR command replay,118,118,acknowledgements,Recorded preview angles only
+AVR replay pulses,236,236,checks,Two virtual outputs
+AVR replay optical slots,54,54,slots,Concurrent simulated LED output
+AVR full optical cycle,138,138,slots,Separate six-frame simulation
