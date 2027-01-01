@@ -1,0 +1,20 @@
+day,date_ist,test,phase,count,total,unit,interpretation
+7,2027-01-01,LED_LDR,COM8,18,18,clean_frames,No flagged receiver events
+7,2027-01-01,V1a,STILL,63,63,matches,Operator kept moving during hide
+7,2027-01-01,V1a,MOVE,105,124,matches,First run
+7,2027-01-01,V1a,HIDE,47,47,matches,Invalid absence test - receiver remained visible
+7,2027-01-01,V1a,RETURN,63,78,matches,No preceding confirmed loss
+7,2027-01-01,V1b,STILL,61,61,matches,Second run
+7,2027-01-01,V1b,MOVE,63,124,matches,Ambiguous candidates
+7,2027-01-01,V1b,HIDE,8,48,matches,All within initial 0.85 s
+7,2027-01-01,V1b,RETURN,51,79,matches,51 consecutive matches after reacquisition
+7,2027-01-01,V2,STILL,121,121,matches,Camera only
+7,2027-01-01,V2,MOVE,223,240,matches,92.9 percent vs 95 percent goal
+7,2027-01-01,V2,REMOVE,32,54,matches,Transition excluded
+7,2027-01-01,V2,HIDE,0,62,matches,Desired zero
+7,2027-01-01,V2,REPLACE,17,46,matches,Transition excluded
+7,2027-01-01,V2,RETURN,146,150,matches,97.3 percent
+7,2027-01-01,AVR,commands,185,185,OK,Recorded CSV replay
+7,2027-01-01,AVR,pulses,370,370,checks,Virtual only
+7,2027-01-01,AVR,LED,54,54,slots,Virtual only
+7,2027-01-01,AVR,single_axis,2,2,sketches,No physical movement tested
