@@ -6,6 +6,12 @@ Can a light sensor recover a byte sent by a blinking LED? INDRA explores that qu
 
 [Repository map](00_START_HERE_Drive_Architecture.md) · [Circuit diagram](03_Hardware_Development/D03_Circuit_Diagrams/D03_04_Optical_Loop.pdf) · [Test log](06_Testing_and_Verification/D03_Optical_Test_Log.csv) · [Five-run sketch](04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/D03_Optical_Bench/indra_optical_five_runs.ino)
 
+## Day 7 • Optical link and receiver tracking
+
+The stationary receiver logged 18/18 clean frames. The camera matched 223/240 moving frames (92.9%) and zero of 62 hidden frames. The virtual Uno accepted 185 replayed commands. Physical servo movement and moving-link alignment remain unverified.
+
+[Software](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/05_Simulations/INDRA_D07_Software.zip) · [Test log](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D07_Test_Log.csv) · [Report](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_D07_Verification_Report_2027-01-01.pdf) · [Team update](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/D07_Updates_and_Files.md)
+
 ## Day 6 • Marker tracking and Uno simulation
 
 The final moving test detected 211 of 239 frames. The other 28 positions were estimates. Wokwi acknowledged three commands. The AVR emulator accepted 118 recorded commands while the LED stream continued. Physical movement remains unverified.
