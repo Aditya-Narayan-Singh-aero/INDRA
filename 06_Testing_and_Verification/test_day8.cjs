@@ -46,4 +46,7 @@ expect('lost second L', change('Optical_Text_Log', ',HELL,text', ',HEL,text'), '
 expect('early pass', change('Optical_Text_Log', 'I,I,numeric,OK,', 'I,I,numeric,OK,LIVE PASS'),
   'Premature or absent');
 
+expect('rewind', change('HELLO_Replay', '23.8', '10.1'), 'Invalid frame clock');
+expect('drift', change('HELLO_Replay', '23.8', '23.9'), 'timing changed');
+
 console.log(count + ' evidence checks passed');
