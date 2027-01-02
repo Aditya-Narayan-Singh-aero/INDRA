@@ -33,4 +33,6 @@ expect('source swap', change('SRM_Live', 'live,complete', 'replay,complete'), 's
 
 expect('duplicate index', change('HELLO_Replay', 'complete,4,', 'complete,3,'), 'Frame sequence');
 
+expect('corrupt CRC', change('SRM_Live', ',190,OK', ',191,OK'), 'CRC-8 mismatch');
+
 console.log(count + ' evidence checks passed');
