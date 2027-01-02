@@ -1,5 +1,11 @@
 # Daily Progress Reports
 
+## Day 8 • Optical text and offline replay
+
+The LED link delivered INDRA, HELLO and SRM in three successful runs. A blocked transmission retained only S. The combined camera and text test stopped at receiver startup before transmission.
+
+[Engineering report](INDRA_D08_Verification_Report_2027-01-02.md) · [Team update and evidence](D08_Updates_and_Files.md)
+
 ## Day 7 • Optical link and receiver tracking
 
 The stationary receiver logged 18/18 clean frames. The camera matched 223/240 moving frames (92.9%) and zero of 62 hidden frames. The virtual Uno accepted 185 replayed commands. Physical servo movement and moving-link alignment remain unverified.
