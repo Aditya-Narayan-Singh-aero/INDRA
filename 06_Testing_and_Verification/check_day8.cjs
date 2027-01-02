@@ -74,6 +74,12 @@ function audit(files) {
     'Non-printable payload byte');
   each([...live, ...replay], r => r.binary === (+r.ascii).toString(2).padStart(8, '0'),
     'Binary and decimal values disagree');
+  function crc8(value) {
+    let c = value;
+    for (let bit = 0; bit < 8; bit++) c = ((c << 1) ^ (c & 128 ? 7 : 0)) & 255;
+    return c;
+  }
+  each(bytes, r => uint(r.crc8) && +r.crc8 === crc8(+r.ascii), 'CRC-8 mismatch');
   // CHECKS
   return errors;
 }
