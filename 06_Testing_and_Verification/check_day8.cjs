@@ -157,6 +157,8 @@ function audit(files) {
     'Point outside preview');
   each(frames, r => r.match !== '0' || (r.x_960 === '' && r.y_540 === ''),
     'Stale coordinates on missed frame');
+  each(frames, r => decimal(r.similarity) && +r.similarity <= 1 &&
+    (r.reason !== 'NO_PATTERN' || +r.similarity === 0), 'Invalid similarity');
   // CHECKS
   return errors;
 }
