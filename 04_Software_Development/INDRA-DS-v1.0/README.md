@@ -1,5 +1,11 @@
 # I.N.D.R.A. - Integrated Network for Denied-Environment Relay Avionics
 
+## Day 8 • Optical text and offline replay
+
+In the existing environment use Streamlit with fragment support (1.37 or later). Launch `python -m streamlit run dashboard/app.py --server.address 127.0.0.1`. Select **Recorded Trials** to replay success, interruption or startup failure, or **Optical Link → Replay HELLO** for the five-byte example. No boards are required for replay.
+
+Live mode also requires the matching Day 8 serial reader in `dashboard/pages/d08/INDRA_Text.py` and firmware. They are pending verification in this snapshot. The optional webcam preview uses desktop OpenCV. Keep generated camera and serial logs private until reviewed.
+
 ## Day 4 • 28–29 December 2026 IST
 
 Run `python -m streamlit run dashboard/app.py`. Select **Optical Receiver** in the sidebar, close Serial Monitor and click **Connect COM8**. Allow 25 seconds for synchronization. Disconnect and download the CSV before closing. The original main page still plots synthetic data. The legacy hardware description below is separate from this bench setup.
@@ -65,4 +71,3 @@ python -m streamlit run dashboard/app.py
 *(Or double-click `run_dashboard.bat` in Windows Explorer)*
 
 ---
-
