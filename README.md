@@ -6,6 +6,12 @@ Can a light sensor recover a byte sent by a blinking LED? INDRA explores that qu
 
 [Repository map](00_START_HERE_Drive_Architecture.md) · [Circuit diagram](03_Hardware_Development/D03_Circuit_Diagrams/D03_04_Optical_Loop.pdf) · [Test log](06_Testing_and_Verification/D03_Optical_Test_Log.csv) · [Five-run sketch](04_Software_Development/INDRA-DS-v1.0/firmware/diagnostics/D03_Optical_Bench/indra_optical_five_runs.ino)
 
+## Day 8 • Optical text and offline replay
+
+The LED link delivered INDRA, HELLO and SRM in three successful runs. A blocked transmission retained only S. The combined camera and text test stopped at receiver startup before transmission.
+
+[Report](07_Project_Reports/INDRA_D08_Verification_Report_2027-01-02.md) · [Bench log](06_Testing_and_Verification/D08_Test_Log.csv) · [Offline demo](04_Software_Development/INDRA-DS-v1.0/dashboard/pages/9_Recorded_Trials.py)
+
 ## Day 7 • Optical link and receiver tracking
 
 The stationary receiver logged 18/18 clean frames. The camera matched 223/240 moving frames (92.9%) and zero of 62 hidden frames. The virtual Uno accepted 185 replayed commands. Physical servo movement and moving-link alignment remain unverified.
@@ -91,4 +97,4 @@ Select **Simulation** in the dashboard. In the terminal, check the recovered bit
 
 ## Next experiments
 
-Test receiver-marker tracking and vary the light level. [Next tests](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/01_Project_Overview/D05_Verification_Plan.md)
+Verify receiver startup, then repeat the live message with tracking active. [Next tests](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/01_Project_Overview/D05_Verification_Plan.md)
