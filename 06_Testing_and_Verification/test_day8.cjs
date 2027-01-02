@@ -19,4 +19,7 @@ expect('original evidence', source);
 
 expect('missing replay', {...source, 'D08_HELLO_Replay.csv': undefined}, 'missing file');
 
+expect('Windows CSV', Object.fromEntries(Object.entries(source).map(([k,v]) =>
+  [k, '\uFEFF' + v.trimEnd().replace(/\r?\n/g, '\r\n') + '\r\n'])));
+
 console.log(count + ' evidence checks passed');
