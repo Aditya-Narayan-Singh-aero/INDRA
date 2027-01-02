@@ -161,6 +161,9 @@ function audit(files) {
     (r.reason !== 'NO_PATTERN' || +r.similarity === 0), 'Invalid similarity');
   check(summary.length === phases.length &&
     phases.every(p => summary.some(r => r.phase === p)), 'Summary phases missing or duplicated');
+  const samples = phase => frames.filter(r => r.phase === phase);
+  each(summary, r => uint(r.frames) && +r.frames > 0 &&
+    +r.frames === samples(r.phase).length, 'Phase frame count mismatch');
   // CHECKS
   return errors;
 }
