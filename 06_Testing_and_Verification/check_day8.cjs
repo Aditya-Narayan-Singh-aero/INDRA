@@ -152,6 +152,9 @@ function audit(files) {
   each(frames, r => r.match === '1' ? r.reason === 'MATCH' :
     r.match === '0' && ['NO_PATTERN','CONFIRMING','WEAK','AMBIGUOUS'].includes(r.reason),
     'Tracking status conflict');
+  each(frames, r => r.match !== '1' ||
+    (uint(r.x_960) && +r.x_960 < 960 && uint(r.y_540) && +r.y_540 < 540),
+    'Point outside preview');
   // CHECKS
   return errors;
 }
