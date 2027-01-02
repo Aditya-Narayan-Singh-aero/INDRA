@@ -102,6 +102,7 @@ function audit(files) {
     'Unexpected CLI run membership');
   check(runs.every(({rows}) => rows.every((r,i) => +r.letter_index === i+1)),
     'CLI letter order changed');
+  each(cli, r => r.character === String.fromCharCode(+r.byte), 'CLI character disagrees with byte');
   // CHECKS
   return errors;
 }
