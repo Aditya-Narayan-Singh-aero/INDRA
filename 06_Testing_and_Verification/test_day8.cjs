@@ -66,4 +66,7 @@ expect('invalid time', change('Tracking', '0.046,STILL', 'NaN,STILL'), 'Tracking
 expect('offscreen', change('Tracking', '4.016,MOVE,1,511', '4.016,MOVE,1,960'), 'outside preview');
 expect('stale point', change('Tracking', '0.001,STILL,0,,,', '0.001,STILL,0,10,20,'), 'Stale coordinates');
 
+expect('hidden match', change('Tracking', '14.031,HIDE,0,,,0.0,NO_PATTERN',
+  '14.031,HIDE,1,200,150,0.85,MATCH'), 'Hidden interval');
+
 console.log(count + ' evidence checks passed');
