@@ -149,6 +149,9 @@ function audit(files) {
   const phases = Object.keys(ends);
   each(frames, r => r.phase === phases.find(p => +r.elapsed_s < ends[p]),
     'Tracking phase disagrees with clock');
+  each(frames, r => r.match === '1' ? r.reason === 'MATCH' :
+    r.match === '0' && ['NO_PATTERN','CONFIRMING','WEAK','AMBIGUOUS'].includes(r.reason),
+    'Tracking status conflict');
   // CHECKS
   return errors;
 }
