@@ -109,6 +109,7 @@ function audit(files) {
   check(runs.every(({rows}) => rows.every((r,i) =>
     r.message_check === (i === rows.length-1 ? 'LIVE PASS' : ''))),
     'Premature or absent CLI completion');
+  each(cli, r => r.lcd_mode === (r.run === '1' ? 'numeric' : 'text'), 'CLI LCD mode mismatch');
   // CHECKS
   return errors;
 }
