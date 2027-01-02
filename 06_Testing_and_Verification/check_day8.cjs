@@ -159,6 +159,8 @@ function audit(files) {
     'Stale coordinates on missed frame');
   each(frames, r => decimal(r.similarity) && +r.similarity <= 1 &&
     (r.reason !== 'NO_PATTERN' || +r.similarity === 0), 'Invalid similarity');
+  check(summary.length === phases.length &&
+    phases.every(p => summary.some(r => r.phase === p)), 'Summary phases missing or duplicated');
   // CHECKS
   return errors;
 }
