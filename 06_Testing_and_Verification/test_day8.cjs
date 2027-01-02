@@ -35,4 +35,7 @@ expect('duplicate index', change('HELLO_Replay', 'complete,4,', 'complete,3,'), 
 
 expect('corrupt CRC', change('SRM_Live', ',190,OK', ',191,OK'), 'CRC-8 mismatch');
 
+expect('short byte', change('SRM_Live', '01010011', '1010011'), 'Binary and decimal');
+expect('bit error', change('SRM_Live', '01010011', '01010010'), 'Binary and decimal');
+
 console.log(count + ' evidence checks passed');
