@@ -164,6 +164,9 @@ function audit(files) {
   const samples = phase => frames.filter(r => r.phase === phase);
   each(summary, r => uint(r.frames) && +r.frames > 0 &&
     +r.frames === samples(r.phase).length, 'Phase frame count mismatch');
+  const detections = phase => samples(phase).filter(r => r.match === '1');
+  each(summary, r => uint(r.matches) && +r.matches === detections(r.phase).length,
+    'Summary match count mismatch');
   // CHECKS
   return errors;
 }
