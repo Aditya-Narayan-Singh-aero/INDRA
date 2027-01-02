@@ -190,6 +190,12 @@ function audit(files) {
   check(dashboard.length === 4 && ['SRM complete','SRM interrupted','COM8 startup failure']
     .every(n => scenario(n).page === 'Recorded Trials') && scenario('HELLO').page === 'Optical Link',
     'Dashboard scenario coverage changed');
+  for (const [name,rows] of [['SRM complete',live],['HELLO',replay]]) {
+    const result = scenario(name);
+    check(+result.accepted_bytes === rows.length && +result.expected_bytes === rows.length &&
+      result.displayed_result === (name === 'HELLO' ? 'Replay complete' : 'Replay passed'),
+      'Unexpected replay result for ' + name);
+  }
   // CHECKS
   return errors;
 }
