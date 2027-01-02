@@ -1,0 +1,6 @@
+source,outcome,frame,elapsed_s,ascii,binary,crc8,byte_check
+replay,complete,1,12.3,72,01001000,255,OK
+replay,complete,2,23.8,69,01000101,220,OK
+replay,complete,3,35.3,76,01001100,227,OK
+replay,complete,4,46.8,76,01001100,227,OK
+replay,complete,5,58.3,79,01001111,234,OK
