@@ -179,6 +179,8 @@ function audit(files) {
     'Movement evidence changed');
   check(samples('HIDE').length === 51 && detections('HIDE').length === 0,
     'Hidden interval changed');
+  check(samples('RETURN').length === 100 && detections('RETURN').length === 100,
+    'Reacquisition evidence changed');
   // CHECKS
   return errors;
 }
