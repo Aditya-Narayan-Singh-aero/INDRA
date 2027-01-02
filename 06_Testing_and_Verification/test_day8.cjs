@@ -31,4 +31,6 @@ expect('partial row', change('SRM_Live', ',190,OK', ',190'), 'wrong field count'
 
 expect('source swap', change('SRM_Live', 'live,complete', 'replay,complete'), 'source must be live');
 
+expect('duplicate index', change('HELLO_Replay', 'complete,4,', 'complete,3,'), 'Frame sequence');
+
 console.log(count + ' evidence checks passed');
