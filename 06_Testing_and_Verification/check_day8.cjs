@@ -100,6 +100,8 @@ function audit(files) {
   check(cli.length === 10 && runs.every(({word, rows}) =>
     rows.length === word.length && rows.every(r => r.message === word)),
     'Unexpected CLI run membership');
+  check(runs.every(({rows}) => rows.every((r,i) => +r.letter_index === i+1)),
+    'CLI letter order changed');
   // CHECKS
   return errors;
 }
