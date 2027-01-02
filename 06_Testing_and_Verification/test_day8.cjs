@@ -60,4 +60,7 @@ expect('unreceived bytes', change('Dashboard_Checks', '3,1,NO SIGNAL', '3,3,NO S
 expect('phantom byte', change('Dashboard_Checks', '3,0,No LED', '3,1,No LED'),
   'Startup failure credited');
 
+expect('wrong phase', change('Tracking', '4.016,MOVE', '4.016,STILL'), 'phase disagrees');
+expect('invalid time', change('Tracking', '0.046,STILL', 'NaN,STILL'), 'Tracking clock');
+
 console.log(count + ' evidence checks passed');
