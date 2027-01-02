@@ -130,6 +130,9 @@ function audit(files) {
     const ends = r.nominal_gap_cm.split('-');
     return ends.length <= 2 && ends.every(s => decimal(s) && +s > 0) && +ends[0] <= +ends.at(-1);
   }, 'Invalid LED gap');
+  check(['NO SIGNAL','FRAME ERROR','NO SIGNAL','MISSING BYTE'].every((reason,i) =>
+    trial(i+5).outcome === reason && trial(i+5).message === 'HI'),
+    'Pre-check faults changed');
   // CHECKS
   return errors;
 }
