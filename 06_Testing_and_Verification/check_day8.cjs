@@ -143,6 +143,8 @@ function audit(files) {
     trial(13).message === trial(14).message, 'Interruption and retry pair incomplete');
   check(trials.length === 16 && trial(16).mode === 'integrated' &&
     trial(16).outcome === 'BLOCKED', 'Missing blocked integrated trial');
+
+  check(ordered(frames), 'Tracking clock reversed or repeated');
   // CHECKS
   return errors;
 }
