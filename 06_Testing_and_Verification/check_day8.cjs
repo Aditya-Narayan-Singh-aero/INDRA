@@ -80,6 +80,7 @@ function audit(files) {
     return c;
   }
   each(bytes, r => uint(r.crc8) && +r.crc8 === crc8(+r.ascii), 'CRC-8 mismatch');
+  each(bytes, r => r.byte_check === 'OK', 'Rejected byte in accepted message');
   // CHECKS
   return errors;
 }
