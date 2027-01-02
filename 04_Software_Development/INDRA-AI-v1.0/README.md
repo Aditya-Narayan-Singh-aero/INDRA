@@ -1,5 +1,9 @@
 # INDRA-AI v1.0 — software package
 
+## Day 8 • Optical text and offline replay
+
+For camera-only calibration, use the [V2 tracker](INDRA_LDR_DryRun_v2.py) with the [USB camera test](INDRA_USB_Camera.py). Camera indices vary by host. See the [Day 8 bench notes](INDRA_D08/README.md) for the dashboard revisions. The 5× selector improves placement but does not establish closed-loop alignment.
+
 ## Day 4 • 28–29 December 2026 IST
 
 Run `python main.py --config config.example.json --dry-run`. This profile uses 95° centers, inverted axes, gains 0.13 and 0.105, an 18 px deadband and 0.60 confidence. The sample port is unassigned. Do not run test.py on the optical receiver port. The camera still misidentified a chair. Keep actuators and laser disconnected.
