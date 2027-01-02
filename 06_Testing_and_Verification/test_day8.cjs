@@ -55,4 +55,9 @@ expect('false 3 cm pass', change('Test_Log', '11,live,HI,3,NO SIGNAL', '11,live,
 
 expect('invented integration pass', change('Test_Log', 'BLOCKED', 'PASS'), 'Missing blocked');
 
+expect('unreceived bytes', change('Dashboard_Checks', '3,1,NO SIGNAL', '3,3,NO SIGNAL'),
+  'Interruption display');
+expect('phantom byte', change('Dashboard_Checks', '3,0,No LED', '3,1,No LED'),
+  'Startup failure credited');
+
 console.log(count + ' evidence checks passed');
