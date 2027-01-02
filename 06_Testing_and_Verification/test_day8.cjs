@@ -1,0 +1,20 @@
+'use strict';
+// Mutate copies in memory. Never edit the original CSVs.
+const {audit, readBundle} = require('./check_day8.cjs');
+const source = readBundle(__dirname);
+let count = 0;
+function expect(label, files, reason) {
+  const errors = audit(files);
+  const ok = reason ? errors.some(e => e.includes(reason)) : errors.length === 0;
+  if (!ok) throw Error(label + ': ' + (errors.join('; ') || 'corruption went undetected'));
+  count++;
+}
+function change(key, before, after) {
+  const filename = 'D08_' + key + '.csv';
+  const csv = source[filename];
+  if (!csv.includes(before)) throw Error('Unknown fixture in ' + filename);
+  return {...source, [filename]: csv.replace(before, after)};
+}
+expect('original evidence', source);
+
+console.log(count + ' evidence checks passed');
