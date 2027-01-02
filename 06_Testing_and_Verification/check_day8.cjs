@@ -186,6 +186,10 @@ function audit(files) {
   each(dashboard, r => uint(r.expected_bytes) && uint(r.accepted_bytes) &&
     +r.expected_bytes > 0 && +r.accepted_bytes <= +r.expected_bytes,
     'Impossible dashboard counts');
+  const scenario = name => dashboard.find(r => r.scenario === name) || {};
+  check(dashboard.length === 4 && ['SRM complete','SRM interrupted','COM8 startup failure']
+    .every(n => scenario(n).page === 'Recorded Trials') && scenario('HELLO').page === 'Optical Link',
+    'Dashboard scenario coverage changed');
   // CHECKS
   return errors;
 }
