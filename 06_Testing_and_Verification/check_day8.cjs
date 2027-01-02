@@ -170,6 +170,8 @@ function audit(files) {
   each(summary, r => decimal(r.match_percent) &&
     +r.match_percent === Math.round(1000 * +r.matches / +r.frames) / 10,
     'Summary percentage mismatch');
+  check(frames.length === 463 && +frames.at(-1).elapsed_s === 23.984,
+    'Tracking capture length changed');
   // CHECKS
   return errors;
 }
