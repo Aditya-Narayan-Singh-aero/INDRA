@@ -26,4 +26,7 @@ expect('quoted notes', change('Test_Log', 'LCD no signal', '"LCD, ""no signal"""
 
 expect('unclosed string', change('Test_Log', 'LCD no signal', '"LCD no signal'), 'invalid quoting');
 
+expect('renamed column', change('SRM_Live', 'elapsed_s', 'elapsed_ms'), 'unexpected columns');
+expect('partial row', change('SRM_Live', ',190,OK', ',190'), 'wrong field count');
+
 console.log(count + ' evidence checks passed');
