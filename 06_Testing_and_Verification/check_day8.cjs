@@ -145,6 +145,10 @@ function audit(files) {
     trial(16).outcome === 'BLOCKED', 'Missing blocked integrated trial');
 
   check(ordered(frames), 'Tracking clock reversed or repeated');
+  const ends = {STILL:4, MOVE:12, REMOVE:14, HIDE:17, REPLACE:19, RETURN:24};
+  const phases = Object.keys(ends);
+  each(frames, r => r.phase === phases.find(p => +r.elapsed_s < ends[p]),
+    'Tracking phase disagrees with clock');
   // CHECKS
   return errors;
 }
