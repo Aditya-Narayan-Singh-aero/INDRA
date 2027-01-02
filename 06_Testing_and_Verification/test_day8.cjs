@@ -38,4 +38,7 @@ expect('corrupt CRC', change('SRM_Live', ',190,OK', ',191,OK'), 'CRC-8 mismatch'
 expect('short byte', change('SRM_Live', '01010011', '1010011'), 'Binary and decimal');
 expect('bit error', change('SRM_Live', '01010011', '01010010'), 'Binary and decimal');
 
+expect('valid replacement byte', change('SRM_Live', '83,01010011,190', '82,01010010,185'),
+  'Live text mismatch');
+
 console.log(count + ' evidence checks passed');
