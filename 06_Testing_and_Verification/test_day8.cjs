@@ -43,4 +43,7 @@ expect('valid replacement byte', change('SRM_Live', '83,01010011,190', '82,01010
 
 expect('lost second L', change('Optical_Text_Log', ',HELL,text', ',HEL,text'), 'Incorrect CLI prefix');
 
+expect('early pass', change('Optical_Text_Log', 'I,I,numeric,OK,', 'I,I,numeric,OK,LIVE PASS'),
+  'Premature or absent');
+
 console.log(count + ' evidence checks passed');
