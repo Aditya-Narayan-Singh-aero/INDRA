@@ -24,6 +24,10 @@ In the combined live trial, the software did not receive INDRA_RX_CRC8_READY on 
 
 In Chennai, confirm the assigned ports and startup banners, check that the transmitter pin matches the installed sketch after the D7/D8 change, then repeat SRM while tracking. Capture the dot, LCD and CRC log together. Physical servo motion and automatic optical alignment remain unverified.
 
+## Reproducing the data checks
+
+Follow the [offline verification guide](../06_Testing_and_Verification/D08_Offline_Verification.md) to recompute CRC-8 values and compare the tracking summary with the 463 raw frames. The 13 accepted characters refer to the two CLI messages plus live SRM. The separate HELLO replay reuses five of those records.
+
 ## Schedule
 3 January — Verify the offline backup, rehearse the demo and finish packing before the 8 PM train.
 4 January — Travel. No required bench work.
