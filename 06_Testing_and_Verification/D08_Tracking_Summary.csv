@@ -1,0 +1,7 @@
+phase,matches,frames,match_percent
+STILL,60,78,76.9
+MOVE,159,159,100.0
+REMOVE,35,40,87.5
+HIDE,0,51,0.0
+REPLACE,13,35,37.1
+RETURN,100,100,100.0
