@@ -60,6 +60,9 @@ function audit(files) {
   }
   const uint = value => /^(0|[1-9]\d*)$/.test(value) && Number.isSafeInteger(+value);
   const decimal = value => /^(0|[1-9]\d*)(\.\d+)?$/.test(value) && Number.isFinite(+value);
+
+  each(live, r => r.source === 'live', 'SRM source must be live');
+  each(replay, r => r.source === 'replay', 'HELLO source must be replay');
   // CHECKS
   return errors;
 }
