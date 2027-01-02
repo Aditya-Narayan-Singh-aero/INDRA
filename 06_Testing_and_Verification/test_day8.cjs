@@ -53,4 +53,6 @@ expect('backwards gap', change('Test_Log', '1-1.5', '1.5-1'), 'Invalid LED gap')
 expect('false 3 cm pass', change('Test_Log', '11,live,HI,3,NO SIGNAL', '11,live,HI,3,PASS'),
   'Longer gap');
 
+expect('invented integration pass', change('Test_Log', 'BLOCKED', 'PASS'), 'Missing blocked');
+
 console.log(count + ' evidence checks passed');
