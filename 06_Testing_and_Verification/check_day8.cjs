@@ -84,6 +84,11 @@ function audit(files) {
   const decode = rows => rows.map(r => String.fromCharCode(+r.ascii)).join('');
   check(decode(live) === 'SRM', 'Live text mismatch');
   check(decode(replay) === 'HELLO', 'Replay text mismatch');
+  function ordered(rows) {
+    return rows.every((r, i) => decimal(r.elapsed_s) && +r.elapsed_s > 0 &&
+      (!i || +r.elapsed_s > +rows[i - 1].elapsed_s));
+  }
+  check(ordered(live) && ordered(replay), 'Invalid frame clock');
   // CHECKS
   return errors;
 }
