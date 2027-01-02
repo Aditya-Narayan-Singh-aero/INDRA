@@ -1,6 +1,6 @@
 # INDRA | GitHub map
 
-1 January 2027 IST  ·  117 files plus this index  ·  [Open INDRA](https://github.com/Aditya-Narayan-Singh-aero/INDRA)
+2 January 2027 IST  ·  137 files plus this index  ·  [Open INDRA](https://github.com/Aditya-Narayan-Singh-aero/INDRA)
 
 Search with Ctrl+F for a filename.
 
@@ -58,6 +58,9 @@ Search with Ctrl+F for a filename.
 - [INDRA-DS-v1.0](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0)
 
 ## [04_Software_Development/INDRA-AI-v1.0](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-AI-v1.0)
+
+- [INDRA_LDR_DryRun_v2.py](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-AI-v1.0/INDRA_LDR_DryRun_v2.py)
+- [INDRA_USB_Camera.py](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-AI-v1.0/INDRA_USB_Camera.py)
 
 - [.gitignore](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-AI-v1.0/.gitignore)
 - [config.example.json](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-AI-v1.0/config.example.json)
@@ -117,6 +120,9 @@ Search with Ctrl+F for a filename.
 - [pages](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/dashboard/pages)
 
 ## [04_Software_Development/INDRA-DS-v1.0/dashboard/pages](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/dashboard/pages)
+
+- [8_Optical_Link.py](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/dashboard/pages/8_Optical_Link.py)
+- [9_Recorded_Trials.py](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/dashboard/pages/9_Recorded_Trials.py)
 
 - [01_Optical_Receiver.py](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/dashboard/pages/01_Optical_Receiver.py)
 
@@ -229,6 +235,14 @@ Search with Ctrl+F for a filename.
 
 ## [06_Testing_and_Verification](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/06_Testing_and_Verification)
 
+- [D08_Dashboard_Checks.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D08_Dashboard_Checks.csv)
+- [D08_HELLO_Replay.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D08_HELLO_Replay.csv)
+- [D08_Optical_Text_Log.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D08_Optical_Text_Log.csv)
+- [D08_SRM_Live.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D08_SRM_Live.csv)
+- [D08_Test_Log.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D08_Test_Log.csv)
+- [D08_Tracking.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D08_Tracking.csv)
+- [D08_Tracking_Summary.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D08_Tracking_Summary.csv)
+
 - [D07_Test_Log.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D07_Test_Log.csv)
 - [D06_Test_Log.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D06_Test_Log.csv)
 - [D05_Test_Log.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D05_Test_Log.csv)
@@ -240,6 +254,9 @@ Search with Ctrl+F for a filename.
 - [Test_Record_Template.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/Test_Record_Template.md)
 
 ## [07_Project_Reports](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/07_Project_Reports)
+
+- [D08_Updates_and_Files.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/D08_Updates_and_Files.md)
+- [INDRA_D08_Verification_Report_2027-01-02.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_D08_Verification_Report_2027-01-02.md)
 
 - [D07_Updates_and_Files.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/D07_Updates_and_Files.md)
 - [INDRA_D07_Verification_Report_2027-01-01.pdf](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/07_Project_Reports/INDRA_D07_Verification_Report_2027-01-01.pdf)
@@ -289,3 +306,18 @@ Search with Ctrl+F for a filename.
 
 - [D05_Teardown_and_Reassembly.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/09_Final_Assembly/D05_Teardown_and_Reassembly.md)
 - [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/09_Final_Assembly/README.md)
+
+
+## [04_Software_Development/INDRA-AI-v1.0/INDRA_D08](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-AI-v1.0/INDRA_D08)
+
+- [INDRA_Click.py](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-AI-v1.0/INDRA_D08/INDRA_Click.py)
+- [INDRA_Combined.py](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-AI-v1.0/INDRA_D08/INDRA_Combined.py)
+- [INDRA_D08_Dashboard.py](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-AI-v1.0/INDRA_D08/INDRA_D08_Dashboard.py)
+- [INDRA_Review.py](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-AI-v1.0/INDRA_D08/INDRA_Review.py)
+- [INDRA_Zoom.py](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-AI-v1.0/INDRA_D08/INDRA_Zoom.py)
+- [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-AI-v1.0/INDRA_D08/README.md)
+
+
+## [04_Software_Development/INDRA-DS-v1.0/dashboard/pages/d08](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/04_Software_Development/INDRA-DS-v1.0/dashboard/pages/d08)
+
+- [INDRA_LDR_DryRun_v2.py](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/04_Software_Development/INDRA-DS-v1.0/dashboard/pages/d08/INDRA_LDR_DryRun_v2.py)
