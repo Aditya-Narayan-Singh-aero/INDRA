@@ -181,6 +181,8 @@ function audit(files) {
     'Hidden interval changed');
   check(samples('RETURN').length === 100 && detections('RETURN').length === 100,
     'Reacquisition evidence changed');
+
+  each(dashboard, r => r.mode === 'offline', 'Replay labelled as live');
   // CHECKS
   return errors;
 }
