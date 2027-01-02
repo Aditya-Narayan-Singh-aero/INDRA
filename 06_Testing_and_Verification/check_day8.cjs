@@ -89,6 +89,9 @@ function audit(files) {
       (!i || +r.elapsed_s > +rows[i - 1].elapsed_s));
   }
   check(ordered(live) && ordered(replay), 'Invalid frame clock');
+  // These timings apply only to these archived runs, not future hardware.
+  each([...live, ...replay], r => Math.abs(+r.elapsed_s - (12.3 + 11.5 * (+r.frame - 1))) < 0.051,
+    'Recorded transmission timing changed');
   // CHECKS
   return errors;
 }
