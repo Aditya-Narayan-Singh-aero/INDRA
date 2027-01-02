@@ -141,6 +141,8 @@ function audit(files) {
   check(trial(13).mode === 'obstruction' && trial(13).outcome === 'NO SIGNAL' &&
     trial(14).mode === 'manual retry' && trial(14).outcome === 'PASS' &&
     trial(13).message === trial(14).message, 'Interruption and retry pair incomplete');
+  check(trials.length === 16 && trial(16).mode === 'integrated' &&
+    trial(16).outcome === 'BLOCKED', 'Missing blocked integrated trial');
   // CHECKS
   return errors;
 }
