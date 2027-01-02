@@ -81,6 +81,9 @@ function audit(files) {
   }
   each(bytes, r => uint(r.crc8) && +r.crc8 === crc8(+r.ascii), 'CRC-8 mismatch');
   each(bytes, r => r.byte_check === 'OK', 'Rejected byte in accepted message');
+  const decode = rows => rows.map(r => String.fromCharCode(+r.ascii)).join('');
+  check(decode(live) === 'SRM', 'Live text mismatch');
+  check(decode(replay) === 'HELLO', 'Replay text mismatch');
   // CHECKS
   return errors;
 }
