@@ -1,0 +1,17 @@
+trial,mode,message,nominal_gap_cm,outcome,notes
+1,live,INDRA,,PASS,5 of 5 in 58.3 seconds
+2,live,HELLO,,PASS,5 of 5 in 58.3 seconds
+3,replay,HELLO,,REPLAY,No serial ports
+4,live,SRM,1-1.5,PASS,3 of 3 in 35.3 seconds and LCD confirmed
+5,live,HI,3,NO SIGNAL,Before jumper check
+6,live,HI,2,FRAME ERROR,Before jumper check
+7,live,HI,1,NO SIGNAL,Before jumper check
+8,live,HI,0.5,MISSING BYTE,LCD no signal
+9,live,HI,1,PASS,After jumper check
+10,live,HI,2,PASS,2 of 2
+11,live,HI,3,NO SIGNAL,After jumper check
+12,live,HI,2.5,NO SIGNAL,After jumper check
+13,obstruction,SRM,1,NO SIGNAL,S retained
+14,manual retry,SRM,1,PASS,Operator confirmed
+15,LCD restart,HI,1,PASS,LCD and dashboard
+16,integrated,SRM,,BLOCKED,No receiver startup confirmation before transmit
