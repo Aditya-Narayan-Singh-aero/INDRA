@@ -22,4 +22,6 @@ expect('missing replay', {...source, 'D08_HELLO_Replay.csv': undefined}, 'missin
 expect('Windows CSV', Object.fromEntries(Object.entries(source).map(([k,v]) =>
   [k, '\uFEFF' + v.trimEnd().replace(/\r?\n/g, '\r\n') + '\r\n'])));
 
+expect('quoted notes', change('Test_Log', 'LCD no signal', '"LCD, ""no signal"""'));
+
 console.log(count + ' evidence checks passed');
