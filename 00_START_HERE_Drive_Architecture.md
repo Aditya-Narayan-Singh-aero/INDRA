@@ -1,6 +1,6 @@
 # INDRA | GitHub map
 
-2 January 2027 IST  ·  137 files plus this index  ·  [Open INDRA](https://github.com/Aditya-Narayan-Singh-aero/INDRA)
+2 January 2027 IST  ·  140 files plus this index  ·  [Open INDRA](https://github.com/Aditya-Narayan-Singh-aero/INDRA)
 
 Search with Ctrl+F for a filename.
 
@@ -234,6 +234,10 @@ Search with Ctrl+F for a filename.
 - [README.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/05_Simulations/README.md)
 
 ## [06_Testing_and_Verification](https://github.com/Aditya-Narayan-Singh-aero/INDRA/tree/main/06_Testing_and_Verification)
+
+- [D08_Offline_Verification.md](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D08_Offline_Verification.md)
+- [check_day8.cjs](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/check_day8.cjs)
+- [test_day8.cjs](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/test_day8.cjs)
 
 - [D08_Dashboard_Checks.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D08_Dashboard_Checks.csv)
 - [D08_HELLO_Replay.csv](https://github.com/Aditya-Narayan-Singh-aero/INDRA/blob/main/06_Testing_and_Verification/D08_HELLO_Replay.csv)
