@@ -196,6 +196,10 @@ function audit(files) {
       result.displayed_result === (name === 'HELLO' ? 'Replay complete' : 'Replay passed'),
       'Unexpected replay result for ' + name);
   }
+  const interrupted = scenario('SRM interrupted');
+  check(+interrupted.accepted_bytes === 1 && +interrupted.expected_bytes === live.length &&
+    interrupted.displayed_result === trial(13).outcome && trial(13).notes === 'S retained',
+    'Interruption display mismatch');
   // CHECKS
   return errors;
 }
