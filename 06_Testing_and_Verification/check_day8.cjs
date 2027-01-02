@@ -125,6 +125,11 @@ function audit(files) {
   check(trial(3).message === decode(replay) && trial(3).mode === 'replay' &&
     trial(3).outcome === 'REPLAY' && trials.filter(r => r.mode === 'replay').length === 1,
     'Replay misclassified in register');
+  each(trials, r => {
+    if (r.nominal_gap_cm === '') return true;
+    const ends = r.nominal_gap_cm.split('-');
+    return ends.length <= 2 && ends.every(s => decimal(s) && +s > 0) && +ends[0] <= +ends.at(-1);
+  }, 'Invalid LED gap');
   // CHECKS
   return errors;
 }
