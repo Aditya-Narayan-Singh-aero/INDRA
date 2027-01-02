@@ -177,6 +177,8 @@ function audit(files) {
     'Stationary acquisition pattern changed');
   check(detections('MOVE').length === 159 && samples('MOVE').length === 159,
     'Movement evidence changed');
+  check(samples('HIDE').length === 51 && detections('HIDE').length === 0,
+    'Hidden interval changed');
   // CHECKS
   return errors;
 }
