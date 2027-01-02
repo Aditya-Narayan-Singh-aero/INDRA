@@ -138,6 +138,9 @@ function audit(files) {
     'Missing successful short-range evidence');
   check([3,2.5].every((gap,i) => trial(i+11).outcome === 'NO SIGNAL' &&
     +trial(i+11).nominal_gap_cm === gap), 'Longer gap results changed');
+  check(trial(13).mode === 'obstruction' && trial(13).outcome === 'NO SIGNAL' &&
+    trial(14).mode === 'manual retry' && trial(14).outcome === 'PASS' &&
+    trial(13).message === trial(14).message, 'Interruption and retry pair incomplete');
   // CHECKS
   return errors;
 }
