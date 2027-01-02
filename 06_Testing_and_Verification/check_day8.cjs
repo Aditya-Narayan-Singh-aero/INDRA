@@ -133,6 +133,9 @@ function audit(files) {
   check(['NO SIGNAL','FRAME ERROR','NO SIGNAL','MISSING BYTE'].every((reason,i) =>
     trial(i+5).outcome === reason && trial(i+5).message === 'HI'),
     'Pre-check faults changed');
+  check([1,2].every((gap,i) => trial(i+9).message === 'HI' &&
+    trial(i+9).outcome === 'PASS' && +trial(i+9).nominal_gap_cm === gap),
+    'Missing successful short-range evidence');
   // CHECKS
   return errors;
 }
