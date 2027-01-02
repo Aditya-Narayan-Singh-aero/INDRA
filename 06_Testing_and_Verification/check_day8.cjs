@@ -183,6 +183,9 @@ function audit(files) {
     'Reacquisition evidence changed');
 
   each(dashboard, r => r.mode === 'offline', 'Replay labelled as live');
+  each(dashboard, r => uint(r.expected_bytes) && uint(r.accepted_bytes) &&
+    +r.expected_bytes > 0 && +r.accepted_bytes <= +r.expected_bytes,
+    'Impossible dashboard counts');
   // CHECKS
   return errors;
 }
