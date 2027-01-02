@@ -117,6 +117,8 @@ function audit(files) {
     return r.ascii === original.byte && r.crc8 === original.crc8 &&
       +r.elapsed_s === +original.elapsed_s;
   }), 'Replay differs from original HELLO trace');
+
+  each(trials, (r,i) => r.trial === String(i+1), 'Trial register sequence mismatch');
   // CHECKS
   return errors;
 }
