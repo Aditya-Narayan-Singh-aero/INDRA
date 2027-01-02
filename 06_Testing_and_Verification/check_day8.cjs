@@ -172,6 +172,9 @@ function audit(files) {
     'Summary percentage mismatch');
   check(frames.length === 463 && +frames.at(-1).elapsed_s === 23.984,
     'Tracking capture length changed');
+  const still = samples('STILL');
+  check(still.length === 78 && still.every((r,i) => r.match === (i < 18 ? '0' : '1')),
+    'Stationary acquisition pattern changed');
   // CHECKS
   return errors;
 }
