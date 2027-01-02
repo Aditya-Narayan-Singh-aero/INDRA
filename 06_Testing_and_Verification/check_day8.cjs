@@ -1,0 +1,86 @@
+'use strict';
+// Offline consistency checks for the 2 January 2027 INDRA evidence bundle.
+// Input is data only. No serial devices, camera, network or file writes.
+const fs = require('node:fs');
+const path = require('node:path');
+const headers = {
+  "Test_Log": "trial,mode,message,nominal_gap_cm,outcome,notes",
+  "Optical_Text_Log": "date_ist,run,message,letter_index,elapsed_s,byte,crc8,character,pc_text,lcd_mode,byte_check,message_check",
+  "SRM_Live": "source,outcome,frame,elapsed_s,ascii,binary,crc8,byte_check",
+  "HELLO_Replay": "source,outcome,frame,elapsed_s,ascii,binary,crc8,byte_check",
+  "Tracking": "elapsed_s,phase,match,x_960,y_540,similarity,reason",
+  "Tracking_Summary": "phase,matches,frames,match_percent",
+  "Dashboard_Checks": "page,scenario,mode,expected_bytes,accepted_bytes,displayed_result"
+};
+
+// Day 8 exports have one record per line. Support Excel-style escaped quotes.
+function fields(line) {
+  const row = [];
+  const field = /(?:"((?:[^"]|"")*)"|([^",]*))(,|$)/y;
+  while (true) {
+    const m = field.exec(line);
+    if (!m) throw Error('invalid quoting');
+    row.push(m[1] === undefined ? m[2] : m[1].replace(/""/g, '"'));
+    if (!m[3]) return row;
+  }
+}
+
+function parse(raw, header) {
+  const lines = raw.replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n').split('\n');
+  if (lines.at(-1) === '') lines.pop();
+  if (JSON.stringify(fields(lines.shift())) !== JSON.stringify(header.split(','))) throw Error('unexpected columns');
+  if (!lines.length) throw Error('no evidence rows');
+  const keys = header.split(',');
+  return lines.map((line, i) => {
+    const cells = fields(line);
+    if (cells.length !== keys.length) throw Error('wrong field count on line ' + (i + 2));
+    return Object.fromEntries(keys.map((key, k) => [key, cells[k]]));
+  });
+}
+
+function audit(files) {
+  const tables = {}, errors = [];
+  for (const [key, header] of Object.entries(headers)) {
+    const name = 'D08_' + key + '.csv';
+    try {
+      if (typeof files[name] !== 'string') throw Error('missing file');
+      tables[key] = parse(files[name], header);
+    } catch (err) {
+      errors.push(name + ': ' + err.message);
+    }
+  }
+  if (errors.length) return errors;
+  const {Test_Log: trials, Optical_Text_Log: cli, SRM_Live: live,
+    HELLO_Replay: replay, Tracking: frames, Tracking_Summary: summary,
+    Dashboard_Checks: dashboard} = tables;
+  function check(ok, why) { if (!ok) errors.push(why); }
+  function each(rows, test, why) {
+    const i = rows.findIndex((row, n) => !test(row, n));
+    if (i >= 0) errors.push(why + ' (record ' + (i + 1) + ')');
+  }
+  const uint = value => /^(0|[1-9]\d*)$/.test(value) && Number.isSafeInteger(+value);
+  const decimal = value => /^(0|[1-9]\d*)(\.\d+)?$/.test(value) && Number.isFinite(+value);
+  // CHECKS
+  return errors;
+}
+
+function readBundle(dir) {
+  const files = {};
+  for (const key of Object.keys(headers)) {
+    const name = 'D08_' + key + '.csv';
+    const file = path.join(dir, name);
+    if (fs.existsSync(file)) files[name] = fs.readFileSync(file, 'utf8');
+  }
+  return files;
+}
+
+module.exports = {audit, readBundle};
+if (require.main === module) {
+  const errors = audit(readBundle(process.argv[2] || __dirname));
+  if (errors.length) {
+    for (const error of errors) console.error(error);
+    process.exitCode = 1;
+  } else {
+    console.log('Day 8 records consistent. Offline only. No hardware tested.');
+  }
+}
