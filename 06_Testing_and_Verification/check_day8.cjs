@@ -136,6 +136,8 @@ function audit(files) {
   check([1,2].every((gap,i) => trial(i+9).message === 'HI' &&
     trial(i+9).outcome === 'PASS' && +trial(i+9).nominal_gap_cm === gap),
     'Missing successful short-range evidence');
+  check([3,2.5].every((gap,i) => trial(i+11).outcome === 'NO SIGNAL' &&
+    +trial(i+11).nominal_gap_cm === gap), 'Longer gap results changed');
   // CHECKS
   return errors;
 }
