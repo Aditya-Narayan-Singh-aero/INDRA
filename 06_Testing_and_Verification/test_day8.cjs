@@ -41,4 +41,6 @@ expect('bit error', change('SRM_Live', '01010011', '01010010'), 'Binary and deci
 expect('valid replacement byte', change('SRM_Live', '83,01010011,190', '82,01010010,185'),
   'Live text mismatch');
 
+expect('lost second L', change('Optical_Text_Log', ',HELL,text', ',HEL,text'), 'Incorrect CLI prefix');
+
 console.log(count + ' evidence checks passed');
