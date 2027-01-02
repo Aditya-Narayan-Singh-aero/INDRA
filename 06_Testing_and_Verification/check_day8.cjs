@@ -103,6 +103,9 @@ function audit(files) {
   check(runs.every(({rows}) => rows.every((r,i) => +r.letter_index === i+1)),
     'CLI letter order changed');
   each(cli, r => r.character === String.fromCharCode(+r.byte), 'CLI character disagrees with byte');
+  check(runs.every(({word,rows}) => rows.every((r,i) =>
+    r.pc_text === word.slice(0,i+1) && r.character === word[i])),
+    'Incorrect CLI prefix');
   // CHECKS
   return errors;
 }
