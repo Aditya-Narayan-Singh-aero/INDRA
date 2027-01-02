@@ -24,4 +24,6 @@ expect('Windows CSV', Object.fromEntries(Object.entries(source).map(([k,v]) =>
 
 expect('quoted notes', change('Test_Log', 'LCD no signal', '"LCD, ""no signal"""'));
 
+expect('unclosed string', change('Test_Log', 'LCD no signal', '"LCD no signal'), 'invalid quoting');
+
 console.log(count + ' evidence checks passed');
