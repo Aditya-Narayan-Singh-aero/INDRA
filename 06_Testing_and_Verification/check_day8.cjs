@@ -66,6 +66,9 @@ function audit(files) {
   for (const rows of [live, replay]) {
     each(rows, r => r.outcome === 'complete', 'Incomplete frame export');
   }
+  for (const rows of [live, replay]) {
+    each(rows, (r, i) => r.frame === String(i + 1), 'Frame sequence mismatch');
+  }
   // CHECKS
   return errors;
 }
