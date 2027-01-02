@@ -63,6 +63,9 @@ function audit(files) {
 
   each(live, r => r.source === 'live', 'SRM source must be live');
   each(replay, r => r.source === 'replay', 'HELLO source must be replay');
+  for (const rows of [live, replay]) {
+    each(rows, r => r.outcome === 'complete', 'Incomplete frame export');
+  }
   // CHECKS
   return errors;
 }
