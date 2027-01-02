@@ -175,6 +175,8 @@ function audit(files) {
   const still = samples('STILL');
   check(still.length === 78 && still.every((r,i) => r.match === (i < 18 ? '0' : '1')),
     'Stationary acquisition pattern changed');
+  check(detections('MOVE').length === 159 && samples('MOVE').length === 159,
+    'Movement evidence changed');
   // CHECKS
   return errors;
 }
