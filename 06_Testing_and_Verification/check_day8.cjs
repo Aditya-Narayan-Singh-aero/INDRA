@@ -112,6 +112,11 @@ function audit(files) {
   each(cli, r => r.lcd_mode === (r.run === '1' ? 'numeric' : 'text'), 'CLI LCD mode mismatch');
   check(runs.every(({rows}) => ordered(rows) && +rows.at(-1)?.elapsed_s === 58.3),
     'CLI session timing mismatch');
+  check(replay.length === runs[1].rows.length && replay.every((r,i) => {
+    const original = runs[1].rows[i];
+    return r.ascii === original.byte && r.crc8 === original.crc8 &&
+      +r.elapsed_s === +original.elapsed_s;
+  }), 'Replay differs from original HELLO trace');
   // CHECKS
   return errors;
 }
