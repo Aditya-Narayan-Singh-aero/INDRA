@@ -72,6 +72,8 @@ function audit(files) {
   const bytes = [...live, ...replay, ...cli.map(r => ({...r, ascii: r.byte}))];
   each(bytes, r => uint(r.ascii) && +r.ascii >= 32 && +r.ascii <= 126,
     'Non-printable payload byte');
+  each([...live, ...replay], r => r.binary === (+r.ascii).toString(2).padStart(8, '0'),
+    'Binary and decimal values disagree');
   // CHECKS
   return errors;
 }
