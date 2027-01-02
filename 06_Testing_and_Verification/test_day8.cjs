@@ -49,4 +49,8 @@ expect('early pass', change('Optical_Text_Log', 'I,I,numeric,OK,', 'I,I,numeric,
 expect('rewind', change('HELLO_Replay', '23.8', '10.1'), 'Invalid frame clock');
 expect('drift', change('HELLO_Replay', '23.8', '23.9'), 'timing changed');
 
+expect('backwards gap', change('Test_Log', '1-1.5', '1.5-1'), 'Invalid LED gap');
+expect('false 3 cm pass', change('Test_Log', '11,live,HI,3,NO SIGNAL', '11,live,HI,3,PASS'),
+  'Longer gap');
+
 console.log(count + ' evidence checks passed');
