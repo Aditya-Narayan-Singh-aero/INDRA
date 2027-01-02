@@ -110,6 +110,8 @@ function audit(files) {
     r.message_check === (i === rows.length-1 ? 'LIVE PASS' : ''))),
     'Premature or absent CLI completion');
   each(cli, r => r.lcd_mode === (r.run === '1' ? 'numeric' : 'text'), 'CLI LCD mode mismatch');
+  check(runs.every(({rows}) => ordered(rows) && +rows.at(-1)?.elapsed_s === 58.3),
+    'CLI session timing mismatch');
   // CHECKS
   return errors;
 }
