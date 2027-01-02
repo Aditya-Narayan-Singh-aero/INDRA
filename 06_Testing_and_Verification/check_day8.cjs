@@ -122,6 +122,9 @@ function audit(files) {
   const trial = n => trials[n-1] || {};
   check([1,2,4].every((n,i) => trial(n).mode === 'live' && trial(n).outcome === 'PASS' &&
     trial(n).message === ['INDRA','HELLO',decode(live)][i]), 'Live runs disagree with register');
+  check(trial(3).message === decode(replay) && trial(3).mode === 'replay' &&
+    trial(3).outcome === 'REPLAY' && trials.filter(r => r.mode === 'replay').length === 1,
+    'Replay misclassified in register');
   // CHECKS
   return errors;
 }
