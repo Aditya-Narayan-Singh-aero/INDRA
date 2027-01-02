@@ -1,0 +1,5 @@
+page,scenario,mode,expected_bytes,accepted_bytes,displayed_result
+Recorded Trials,SRM complete,offline,3,3,Replay passed
+Recorded Trials,SRM interrupted,offline,3,1,NO SIGNAL
+Recorded Trials,COM8 startup failure,offline,3,0,No LED command sent
+Optical Link,HELLO,offline,5,5,Replay complete
