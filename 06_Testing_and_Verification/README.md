@@ -2,6 +2,8 @@
 
 ## Day 8 • Optical text and offline replay
 
+[Check the seven archived CSVs offline](D08_Offline_Verification.md) with Node.js 18+. The checker preserves expected failures and checks the recorded byte and frame counts.
+
 The LED link delivered INDRA, HELLO and SRM in three successful runs. A blocked transmission retained only S. The combined camera and text test stopped at receiver startup before transmission.
 
 [Run register](D08_Test_Log.csv) · [Two CLI tests](D08_Optical_Text_Log.csv) · [SRM](D08_SRM_Live.csv) · [HELLO replay](D08_HELLO_Replay.csv) · [Camera frames](D08_Tracking.csv) · [Tracking summary](D08_Tracking_Summary.csv) · [Replay checks](D08_Dashboard_Checks.csv)
