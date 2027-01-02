@@ -1,0 +1,11 @@
+date_ist,run,message,letter_index,elapsed_s,byte,crc8,character,pc_text,lcd_mode,byte_check,message_check
+2027-01-02,1,INDRA,1,12.3,73,248,I,I,numeric,OK,
+2027-01-02,1,INDRA,2,23.8,78,237,N,IN,numeric,OK,
+2027-01-02,1,INDRA,3,35.3,68,219,D,IND,numeric,OK,
+2027-01-02,1,INDRA,4,46.8,82,185,R,INDR,numeric,OK,
+2027-01-02,1,INDRA,5,58.3,65,192,A,INDRA,numeric,OK,LIVE PASS
+2027-01-02,2,HELLO,1,12.3,72,255,H,H,text,OK,
+2027-01-02,2,HELLO,2,23.8,69,220,E,HE,text,OK,
+2027-01-02,2,HELLO,3,35.3,76,227,L,HEL,text,OK,
+2027-01-02,2,HELLO,4,46.8,76,227,L,HELL,text,OK,
+2027-01-02,2,HELLO,5,58.3,79,234,O,HELLO,text,OK,LIVE PASS
