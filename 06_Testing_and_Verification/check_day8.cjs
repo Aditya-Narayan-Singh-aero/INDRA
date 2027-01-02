@@ -167,6 +167,9 @@ function audit(files) {
   const detections = phase => samples(phase).filter(r => r.match === '1');
   each(summary, r => uint(r.matches) && +r.matches === detections(r.phase).length,
     'Summary match count mismatch');
+  each(summary, r => decimal(r.match_percent) &&
+    +r.match_percent === Math.round(1000 * +r.matches / +r.frames) / 10,
+    'Summary percentage mismatch');
   // CHECKS
   return errors;
 }
