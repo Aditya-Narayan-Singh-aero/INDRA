@@ -94,6 +94,12 @@ function audit(files) {
     'Recorded transmission timing changed');
 
   each(cli, r => r.date_ist === '2027-01-02', 'Unexpected CLI session date');
+  const runs = ['INDRA','HELLO'].map((word, i) => ({
+    word, rows: cli.filter(r => r.run === String(i + 1))
+  }));
+  check(cli.length === 10 && runs.every(({word, rows}) =>
+    rows.length === word.length && rows.every(r => r.message === word)),
+    'Unexpected CLI run membership');
   // CHECKS
   return errors;
 }
