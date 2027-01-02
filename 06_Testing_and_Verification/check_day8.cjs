@@ -92,6 +92,8 @@ function audit(files) {
   // These timings apply only to these archived runs, not future hardware.
   each([...live, ...replay], r => Math.abs(+r.elapsed_s - (12.3 + 11.5 * (+r.frame - 1))) < 0.051,
     'Recorded transmission timing changed');
+
+  each(cli, r => r.date_ist === '2027-01-02', 'Unexpected CLI session date');
   // CHECKS
   return errors;
 }
