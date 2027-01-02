@@ -119,6 +119,9 @@ function audit(files) {
   }), 'Replay differs from original HELLO trace');
 
   each(trials, (r,i) => r.trial === String(i+1), 'Trial register sequence mismatch');
+  const trial = n => trials[n-1] || {};
+  check([1,2,4].every((n,i) => trial(n).mode === 'live' && trial(n).outcome === 'PASS' &&
+    trial(n).message === ['INDRA','HELLO',decode(live)][i]), 'Live runs disagree with register');
   // CHECKS
   return errors;
 }
