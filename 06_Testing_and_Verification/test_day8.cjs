@@ -69,4 +69,8 @@ expect('stale point', change('Tracking', '0.001,STILL,0,,,', '0.001,STILL,0,10,2
 expect('hidden match', change('Tracking', '14.031,HIDE,0,,,0.0,NO_PATTERN',
   '14.031,HIDE,1,200,150,0.85,MATCH'), 'Hidden interval');
 
+expect('inflated matches', change('Tracking_Summary', 'STILL,60', 'STILL,78'), 'match count mismatch');
+expect('wrong rounding', change('Tracking_Summary', '76.9', '77.0'), 'percentage mismatch');
+expect('duplicate phase', change('Tracking_Summary', 'HIDE', 'MOVE'), 'Summary phases');
+
 console.log(count + ' evidence checks passed');
