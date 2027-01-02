@@ -63,4 +63,7 @@ expect('phantom byte', change('Dashboard_Checks', '3,0,No LED', '3,1,No LED'),
 expect('wrong phase', change('Tracking', '4.016,MOVE', '4.016,STILL'), 'phase disagrees');
 expect('invalid time', change('Tracking', '0.046,STILL', 'NaN,STILL'), 'Tracking clock');
 
+expect('offscreen', change('Tracking', '4.016,MOVE,1,511', '4.016,MOVE,1,960'), 'outside preview');
+expect('stale point', change('Tracking', '0.001,STILL,0,,,', '0.001,STILL,0,10,20,'), 'Stale coordinates');
+
 console.log(count + ' evidence checks passed');
