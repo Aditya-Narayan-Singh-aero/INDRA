@@ -17,4 +17,6 @@ function change(key, before, after) {
 }
 expect('original evidence', source);
 
+expect('missing replay', {...source, 'D08_HELLO_Replay.csv': undefined}, 'missing file');
+
 console.log(count + ' evidence checks passed');
