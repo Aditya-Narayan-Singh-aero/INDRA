@@ -106,6 +106,9 @@ function audit(files) {
   check(runs.every(({word,rows}) => rows.every((r,i) =>
     r.pc_text === word.slice(0,i+1) && r.character === word[i])),
     'Incorrect CLI prefix');
+  check(runs.every(({rows}) => rows.every((r,i) =>
+    r.message_check === (i === rows.length-1 ? 'LIVE PASS' : ''))),
+    'Premature or absent CLI completion');
   // CHECKS
   return errors;
 }
