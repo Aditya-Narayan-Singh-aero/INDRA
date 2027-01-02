@@ -200,6 +200,9 @@ function audit(files) {
   check(+interrupted.accepted_bytes === 1 && +interrupted.expected_bytes === live.length &&
     interrupted.displayed_result === trial(13).outcome && trial(13).notes === 'S retained',
     'Interruption display mismatch');
+  const blocked = scenario('COM8 startup failure');
+  check(+blocked.accepted_bytes === 0 && +blocked.expected_bytes === trial(16).message?.length &&
+    blocked.displayed_result === 'No LED command sent', 'Startup failure credited with data');
   // CHECKS
   return errors;
 }
