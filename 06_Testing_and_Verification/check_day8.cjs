@@ -155,6 +155,8 @@ function audit(files) {
   each(frames, r => r.match !== '1' ||
     (uint(r.x_960) && +r.x_960 < 960 && uint(r.y_540) && +r.y_540 < 540),
     'Point outside preview');
+  each(frames, r => r.match !== '0' || (r.x_960 === '' && r.y_540 === ''),
+    'Stale coordinates on missed frame');
   // CHECKS
   return errors;
 }
